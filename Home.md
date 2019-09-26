@@ -1,0 +1,29 @@
+# Anteproyecto SOLINDAR
+
+![](https://github.com/USB-EC3883-III-2019/EC3883-G05/blob/master/docs/Imagenes/Solindar.jpg)
+
+_Prototipo SOLINDAR_
+
+## Descripción del Proyecto
+El presente proyecto consiste en el desarrollo de un prototipo de un dispositivo SONAR-LIDAR 2D, capaz de detectar la distancia de objetos a través de diferentes estrategias, como lo son la medición de distancia a través de sensores de ultrasonido y de luz infrarroja. 
+
+El SOLINDAR será implementado sobre una tarjeta de desarrollo DEMOQE128, donde ademas de integrar las estrategias de detección, se debe programar el funcionamiento de un motor de pasos para que este funja como base movilizadora de ambos sensores que permitirá detectar los objetos dentro de un rango en específico. El diseño de dicho dispositivo esta basado en la adquisición de la señales por la placa, filtrado de dichos datos obtenidos dentro del microcontrolador y transmisión a través de bluetooth, para su posterior procesamiento y visualización sobre la pantalla de una PC.
+
+Además del diseño y prueba del hardware (Canal de adquisición de datos/Motor de pasos), así como del firmware (Filtrado de datos y empaquetado de datos), el proyecto contempla un desarrollo en software (interfaz gráfica) que permite a el usuario seleccionar el tipo de vista SONAR/LIDAR/SOLINDAR, además de observar el mapa 2D con la posición actual del sistema. Asimismo, este software permite el almacenamiento de dichos datos en un log dentro de la PC que corre la aplicación. 
+
+## Diseño
+
+* **Diseño Básico**
+
+* **Diseño Específico: Hardware**
+
+* **Diseño Específico: Firmware**
+
+## Funcionamiento
+
+* **Diagrama en bloques: Firmware**
+
+* **Diagrama en bloques: Software**
+
+* **Protocolo de comunicación**
+
