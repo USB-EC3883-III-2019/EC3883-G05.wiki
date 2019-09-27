@@ -15,6 +15,9 @@ Además del diseño y prueba del hardware (Canal de adquisición de datos/Motor 
 
 * **Diseño Básico**
 
+El esquema general del sistema completo es el presentado acontinuación, de aquí nuestros esfuerzos serán principalmente en los dos últimos bloques que componen el desarrollo del firmware para la generación de las señales SONAR/LIDAR, su detección, procesamiento y luego enviado a PC, por otro lado el desarrollo del software en PC viene dado por la interfaz gráfica para el usuario.
+![](https://github.com/USB-EC3883-III-2019/EC3883-G05/blob/master/docs/Imagenes/Diagrama%20de%20bloques%20dise%C3%B1o%20basico.jpg.crdownload) 
+_Diagrama de bloques del sistema completo_
 * **Diseño Específico: Hardware**
 
 * **Diseño Específico: Firmware**
