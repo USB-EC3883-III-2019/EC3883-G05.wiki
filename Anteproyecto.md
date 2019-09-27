@@ -18,7 +18,12 @@ Además del diseño y prueba del hardware (Canal de adquisición de datos/Motor 
 El esquema general del sistema completo es el presentado acontinuación, de aquí nuestros esfuerzos serán principalmente en los dos últimos bloques que componen el desarrollo del firmware para la generación de las señales SONAR/LIDAR, su detección, procesamiento y luego enviado a PC, por otro lado el desarrollo del software en PC viene dado por la interfaz gráfica para el usuario.
 ![](https://github.com/USB-EC3883-III-2019/EC3883-G05/blob/master/docs/Imagenes/Diagrama%20de%20bloques%20dise%C3%B1o%20basico.jpg) 
 _Diagrama de bloques del sistema completo_
+
 * **Diseño Específico: Hardware**
+
+A su vez el sistema del motor de pasos esta compuesto por varias etapas como se muestra en la figura, que son de importancia para poder realizar el barrido de manera fluida y efectiva, ademas de obtener medidas precisas, lo cual es esencial para las muestras tomadas por los sensores de SONAR/LIDAR para detectar correctamente los objetos dentro del rango comprendido por el motor de pasos. Para ello se generarán desde el microcontrolador una secuencia de bits que serán recibidas por el driver para manejar el accionamiento de bobinas adecuadamente.
+![](https://github.com/USB-EC3883-III-2019/EC3883-G05/blob/master/docs/Imagenes/Diagrama%20de%20bloques%20Hardware.jpg)
+_Diagrama de bloques del Hardware_
 
 * **Diseño Específico: Firmware**
 
