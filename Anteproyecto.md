@@ -17,21 +17,29 @@ Además del diseño y prueba del hardware (Canal de adquisición de datos/Motor 
 
 El esquema general del sistema completo es el presentado acontinuación, de aquí nuestros esfuerzos serán principalmente en los dos últimos bloques que componen el desarrollo del firmware para la generación de las señales SONAR/LIDAR, su detección, procesamiento y luego enviado a PC, por otro lado el desarrollo del software en PC viene dado por la interfaz gráfica para el usuario.
 ![](https://github.com/USB-EC3883-III-2019/EC3883-G05/blob/master/docs/Imagenes/Diagrama%20de%20bloques%20dise%C3%B1o%20basico.jpg) 
-_Diagrama de bloques del sistema completo_
+_Diagrama de bloques sistema completo_
 
 * **Diseño Específico: Hardware**
 
 A su vez el sistema del motor de pasos esta compuesto por varias etapas como se muestra en la figura, que son de importancia para poder realizar el barrido de manera fluida y efectiva, ademas de obtener medidas precisas, lo cual es esencial para las muestras tomadas por los sensores de SONAR/LIDAR para detectar correctamente los objetos dentro del rango comprendido por el motor de pasos. Para ello se generarán desde el microcontrolador una secuencia de bits que serán recibidas por el driver para manejar el accionamiento de bobinas adecuadamente.
 ![](https://github.com/USB-EC3883-III-2019/EC3883-G05/blob/master/docs/Imagenes/Diagrama%20de%20bloques%20Hardware.jpg)
-_Diagrama de bloques del Hardware_
+_Diagrama de bloques Hardware_
+
+Los sensores a implementar son un Devantech SRF04/05 para el SONAR, con un rango de alcance de 1,7-431 centímetros, y un Sharp GP2Y0A21YK para el LIDAR con un rango de alcance de 10-80 centímetros. Por último se utilizará un modulo de bluetooth eb501-SER para establecer la comunicación con la PC. 
 
 * **Diseño Específico: Firmware**
+
+Para el diseño del firmware (microcontrolador), se dividió en bloques por procesos que el microcontrolador debe realizar, luego de la detección de las señales por parte de los diferentes sensores. En principio es el encargado de muestrear la señal a través del ADC, luego se encarga de procesar dichas señales a traves de un filtro digital de tipo FIR, con coeficientes previamente calculados. Luego del filtrado se procede a realizar los ajustes para las mediciones de distancia dependiendo de cada sensor, ancho de pulso (SONAR), voltaje (LIDAR). Por último se realiza el empaquetado de datos según el protocolo de comunicación seleccionado para enviar los datos al módulo de bluetooth. 
+![](https://github.com/USB-EC3883-III-2019/EC3883-G05/blob/master/docs/Imagenes/Diagrama%20de%20bloques%20firmware.jpg)
+_Diagrama de bloques Firmware_
 
 ## Funcionamiento
 
 * **Diagrama en bloques: Firmware**
 
 * **Diagrama en bloques: Software**
+
+La interfaz gráfica se encargará de establecer la conexión por el puerto serial virtual con el bluetooth del módulo conectado al microcontrolador. Para este proyecto la implementación de datos sera unidireccional (microcontrolador-PC). Asimismo, el usuario sera capaz de elegir en dicha interfaz, si desea visualizar el sistema de tipo SONAR, LIDAR o su fusión. Es por ello que la fusión de dichos sensores para mejorar la localización de objetos se hará en dicho programa, debido a que el poder de procesamiento en PC es mas alto comparado con el microcontrolador. Finalmente dicha interfaz mostrará al usuario la localización de objetos en su entorno en tiempo real.  
 
 * **Protocolo de comunicación**
 
