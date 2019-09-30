@@ -33,11 +33,29 @@ Para el diseño del firmware (microcontrolador), se dividió en bloques por proc
 ![](https://github.com/USB-EC3883-III-2019/EC3883-G05/blob/master/docs/Imagenes/Diagrama%20de%20bloques%20firmware.jpg)
 _Diagrama de bloques Firmware_
 
-## Funcionamiento
+## Firmware
 
-* **Diagrama en bloques: Firmware**
+### Programa Principal
 
-* **Diagrama en bloques: Software**
+![](https://github.com/USB-EC3883-III-2019/EC3883-G05/blob/master/docs/Imagenes/firmware_main.png)
+
+### Interrupciones
+
+- **Interrupción Externa**
+
+![](https://github.com/USB-EC3883-III-2019/EC3883-G05/blob/master/docs/Imagenes/firmware_int_ext.png)
+
+- **Interrupción de Timer**
+
+![](https://github.com/USB-EC3883-III-2019/EC3883-G05/blob/master/docs/Imagenes/firmware_int_timer.png)
+
+#### Rutinas
+
+- **Control de Motor**
+
+![](https://github.com/USB-EC3883-III-2019/EC3883-G05/blob/master/docs/Imagenes/firmware_routine_motor.png)
+
+## Software
 
 La interfaz gráfica se encargará de establecer la conexión por el puerto serial virtual con el bluetooth del módulo conectado al microcontrolador. Para este proyecto la implementación de datos sera unidireccional (microcontrolador-PC). Asimismo, el usuario sera capaz de elegir en dicha interfaz, si desea visualizar el sistema de tipo SONAR, LIDAR o su fusión. Es por ello que la fusión de dichos sensores para mejorar la localización de objetos se hará en dicho programa, debido a que el poder de procesamiento en PC es mas alto comparado con el microcontrolador. Finalmente dicha interfaz mostrará al usuario la localización de objetos en su entorno en tiempo real.  
 ![](https://github.com/USB-EC3883-III-2019/EC3883-G05/blob/master/docs/Imagenes/Diagrama%20de%20flujo%20software.JPG)
@@ -48,13 +66,13 @@ _Diagrama de flujo Software_
 
 _Diagrama de flujo Desempaquetado_
 
-* **Protocolo de comunicación**
+## Protocolo de comunicación
 
 Para la interpretación deseada en la interfaz gráfica, es necesario la recepción de 3 tipos de datos. El primero es la posición del motor para saber hacia donde se están apuntando los sensores, para ello utilizaremos 6 bits con lo que tenemos 64 posiciones para barrer 270°. Luego son necesarios los datos del SONAR y del LIDAR, para el primero utilizaremos 9 bits, debido a que la distancia mas grande a medir es de 431 centimetros. Por otro lado para el LIDAR, utilizaremos 12 bits debido a que es la máxima resolución brindada por el ADC, la cual es necesaria debido a la complejidad de la curva del sensor. Finalmente comprimiremos dichos datos en 4 bytes de la siguiente manera.
 ![](https://github.com/USB-EC3883-III-2019/EC3883-G05/blob/master/docs/Imagenes/Protocolo%20de%20comunicaciones.jpg)
 _Diagrama protocolo de comunicación_
 
-* **Esquema de trabajo**
+## Esquema de trabajo
 
 Finalmente distribuiremos el trabajo a lo largo del proyecto de la siguiente manera, tomando en cuenta las semanas y actividades.
 ![](https://github.com/USB-EC3883-III-2019/EC3883-G05/blob/master/docs/Imagenes/Gantt%20Diagram.svg)
