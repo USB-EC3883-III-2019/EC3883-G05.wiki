@@ -40,6 +40,13 @@ _Diagrama de bloques Firmware_
 * **Diagrama en bloques: Software**
 
 La interfaz gráfica se encargará de establecer la conexión por el puerto serial virtual con el bluetooth del módulo conectado al microcontrolador. Para este proyecto la implementación de datos sera unidireccional (microcontrolador-PC). Asimismo, el usuario sera capaz de elegir en dicha interfaz, si desea visualizar el sistema de tipo SONAR, LIDAR o su fusión. Es por ello que la fusión de dichos sensores para mejorar la localización de objetos se hará en dicho programa, debido a que el poder de procesamiento en PC es mas alto comparado con el microcontrolador. Finalmente dicha interfaz mostrará al usuario la localización de objetos en su entorno en tiempo real.  
+![](https://github.com/USB-EC3883-III-2019/EC3883-G05/blob/master/docs/Imagenes/Diagrama%20de%20flujo%20software.JPG)
+
+_Diagrama de flujo Software_
+
+![](https://github.com/USB-EC3883-III-2019/EC3883-G05/blob/master/docs/Imagenes/Diagrama%20de%20flujo%20desempaquetado.JPG)
+
+_Diagrama de flujo Desempaquetado_
 
 * **Protocolo de comunicación**
 
