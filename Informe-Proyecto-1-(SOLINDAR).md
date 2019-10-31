@@ -21,3 +21,8 @@ Para completar los requerimientos es necesario el diseño y prueba del hardware 
 * Software
 
 ## Ejecución del proyecto:
+En la siguiente imagen se muestra el montaje final de nuestra implementación del hardware, donde se puede observar en la parte superior el circuito regulador a 5 voltios, además de los respectivos circuitos de acondicionamiento y protección para cada sensor implementado.
+
+En las siguientes imágenes podemos observar las diferentes estrategias de detección implementadas dentro de la interfaz gráfica. Para ello se realizo el mismo montaje con obstáculos en su entorno, para observar las  diferencias entre las distintas estrategias implementadas.
+
+Podemos validar que la medición recomendable es la fusión, ya que presenta un mayor grado de precisión, esto debido a la generación del dato de medición respecto a los dos sensores diferentes. 
