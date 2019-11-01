@@ -1,1 +1,5 @@
 - ## [SOLINDAR](https://github.com/USB-EC3883-III-2019/EC3883-G05/wiki/SOLINDAR)
+  - #### [Anteproyecto](https://github.com/USB-EC3883-III-2019/EC3883-G05/wiki/Anteproyecto)
+  - #### [Hardware](https://github.com/USB-EC3883-III-2019/EC3883-G05/wiki/Hardware)
+  - #### [Firmware](https://github.com/USB-EC3883-III-2019/EC3883-G05/wiki/Firmware)
+  - #### [Software](https://github.com/USB-EC3883-III-2019/EC3883-G05/wiki/Software)
