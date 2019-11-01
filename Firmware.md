@@ -9,7 +9,7 @@
 ### Protocolo de comunicación
 
 Para la comunicación entre el microcontrolador y la PC, es necesario definir una trama, la cual es la unidad de envió de datos para transportar la información y que permite en la recepción la extracción de dicha información de manera correcta y ordenada. Es por ello que se realizo la siguiente codificación.
-![Protocolo de comunicaciones](Imagenes/Anteproyecto/Protocolo_de_comunicaciones.jpg)
+![Protocolo de comunicaciones](Imagenes/Anteproyecto/Protocolo_de_comunicaciones.svg)
 
 _Trama para la comunicación_
 
