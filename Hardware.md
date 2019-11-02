@@ -38,3 +38,10 @@ _Conexiones LIDAR_
 
 _Conexiones Driver_
 ### Montaje
+![Montaje principal](Imagenes/Proyecto/Montaje1.jpg)
+
+_Montaje principal_
+
+![Montaje motor](Imagenes/Proyecto/Montaje2.jpg)
+
+_Montaje sensores_
