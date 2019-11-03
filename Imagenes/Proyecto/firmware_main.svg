@@ -1,0 +1,178 @@
+<!DOCTYPE svg [<!ENTITY nbsp "&#160;">]><svg width="100%" height="583pt" viewBox="0.00 0.00 510.35 583.00" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink">
+<g id="graph0" class="graph" transform="scale(1 1) rotate(0) translate(4 579)">
+<title>state transitions</title>
+<polygon fill="#ffffff" stroke="transparent" points="-4,4 -4,-579 506.348,-579 506.348,4 -4,4"></polygon>
+<g id="clust1" class="cluster">
+<title>cluster_op4</title>
+<path fill="none" stroke="#000000" stroke-width="2" d="M20,-8C20,-8 225,-8 225,-8 231,-8 237,-14 237,-20 237,-20 237,-192 237,-192 237,-198 231,-204 225,-204 225,-204 20,-204 20,-204 14,-204 8,-198 8,-192 8,-192 8,-20 8,-20 8,-14 14,-8 20,-8"></path>
+<text text-anchor="start" x="80.4952" y="-185.2" font-family="Helvetica,sans-Serif" font-size="12.00" fill="#000000">Medir Sensores</text>
+</g>
+<!-- initial -->
+<g id="node1" class="node">
+<title>initial</title>
+<ellipse fill="#000000" stroke="#000000" stroke-width="2" cx="230" cy="-557" rx="5.5" ry="5.5"></ellipse>
+</g>
+<!-- op1 -->
+<g id="node2" class="node">
+<title>op1</title>
+<polygon fill="transparent" stroke="transparent" stroke-width="2" points="272,-511 188,-511 188,-425 272,-425 272,-511"></polygon>
+<text text-anchor="start" x="194.0012" y="-494.2" font-family="Helvetica,sans-Serif" font-size="12.00" fill="#000000">Inicialización</text>
+<text text-anchor="start" x="193.5224" y="-474.2" font-family="Helvetica,sans-Serif" font-size="12.00" fill="#000000">• Periféricos</text>
+<text text-anchor="start" x="194" y="-454.2" font-family="Helvetica,sans-Serif" font-size="12.00" fill="#000000">• Módulos</text>
+<text text-anchor="start" x="194" y="-434.2" font-family="Helvetica,sans-Serif" font-size="12.00" fill="#000000">• Motor</text>
+<polygon fill="#000000" stroke="#000000" points="188,-488 188,-488 272,-488 272,-488 188,-488"></polygon>
+<path fill="none" stroke="#000000" stroke-width="2" d="M201,-426C201,-426 259,-426 259,-426 265,-426 271,-432 271,-438 271,-438 271,-498 271,-498 271,-504 265,-510 259,-510 259,-510 201,-510 201,-510 195,-510 189,-504 189,-498 189,-498 189,-438 189,-438 189,-432 195,-426 201,-426"></path>
+</g>
+<!-- initial&#45;&gt;op1 -->
+<g id="edge2" class="edge">
+<title>initial-&gt;op1</title>
+<path fill="none" stroke="#000000" d="M230,-551.4327C230,-544.9466 230,-533.5334 230,-521.1921"></path>
+<polygon fill="#000000" stroke="#000000" points="233.5001,-521.172 230,-511.172 226.5001,-521.1721 233.5001,-521.172"></polygon>
+<text text-anchor="middle" x="231.3895" y="-522" font-family="Helvetica,sans-Serif" font-size="10.00" fill="#000000"> </text>
+</g>
+<!-- op2 -->
+<g id="node3" class="node">
+<title>op2</title>
+<polygon fill="transparent" stroke="transparent" stroke-width="2" points="302,-397 158,-397 158,-331 302,-331 302,-397"></polygon>
+<text text-anchor="start" x="218.0024" y="-380.2" font-family="Helvetica,sans-Serif" font-size="12.00" fill="#000000">Wait</text>
+<text text-anchor="start" x="163.6586" y="-360.2" font-family="Helvetica,sans-Serif" font-size="12.00" fill="#000000">Detiene el clock del CPU</text>
+<text text-anchor="start" x="163.9712" y="-340.2" font-family="Helvetica,sans-Serif" font-size="12.00" fill="#000000">a la espera de un evento</text>
+<polygon fill="#000000" stroke="#000000" points="158,-374 158,-374 302,-374 302,-374 158,-374"></polygon>
+<path fill="none" stroke="#000000" stroke-width="2" d="M171,-332C171,-332 289,-332 289,-332 295,-332 301,-338 301,-344 301,-344 301,-384 301,-384 301,-390 295,-396 289,-396 289,-396 171,-396 171,-396 165,-396 159,-390 159,-384 159,-384 159,-344 159,-344 159,-338 165,-332 171,-332"></path>
+</g>
+<!-- op1&#45;&gt;op2 -->
+<g id="edge3" class="edge">
+<title>op1-&gt;op2</title>
+<path fill="none" stroke="#000000" d="M230,-424.7981C230,-419.008 230,-413.068 230,-407.2766"></path>
+<polygon fill="#000000" stroke="#000000" points="233.5001,-407.077 230,-397.0771 226.5001,-407.0771 233.5001,-407.077"></polygon>
+<text text-anchor="middle" x="231.3895" y="-408" font-family="Helvetica,sans-Serif" font-size="10.00" fill="#000000"> </text>
+</g>
+<!-- op3 -->
+<g id="node4" class="node">
+<title>op3</title>
+<polygon fill="transparent" stroke="transparent" stroke-width="2" points="228,-303 124,-303 124,-267 228,-267 228,-303"></polygon>
+<text text-anchor="start" x="134.6618" y="-281.2" font-family="Helvetica,sans-Serif" font-size="12.00" fill="#000000">Mueve el Motor</text>
+<path fill="none" stroke="#000000" stroke-width="2" d="M136.3333,-268C136.3333,-268 215.6667,-268 215.6667,-268 221.3333,-268 227,-273.6667 227,-279.3333 227,-279.3333 227,-290.6667 227,-290.6667 227,-296.3333 221.3333,-302 215.6667,-302 215.6667,-302 136.3333,-302 136.3333,-302 130.6667,-302 125,-296.3333 125,-290.6667 125,-290.6667 125,-279.3333 125,-279.3333 125,-273.6667 130.6667,-268 136.3333,-268"></path>
+</g>
+<!-- op2&#45;&gt;op3 -->
+<g id="edge4" class="edge">
+<title>op2-&gt;op3</title>
+<path fill="none" stroke="#000000" d="M207.412,-330.9546C203.0624,-324.5913 198.5558,-317.9982 194.3602,-311.8603"></path>
+<polygon fill="#000000" stroke="#000000" points="197.0231,-309.5536 188.4904,-303.2731 191.2441,-313.5038 197.0231,-309.5536"></polygon>
+<text text-anchor="start" x="201" y="-314" font-family="Helvetica,sans-Serif" font-size="10.00" fill="#000000">MotorState = Ready &nbsp;&nbsp;</text>
+</g>
+<!-- ]join -->
+<g id="node7" class="node">
+<title>]join</title>
+<polygon fill="#000000" stroke="#000000" stroke-width="2" points="190,-239 136,-239 136,-232 190,-232 190,-239"></polygon>
+<text text-anchor="middle" x="163" y="-231.9" font-family="Helvetica,sans-Serif" font-size="12.00" fill="#000000"> </text>
+</g>
+<!-- op3&#45;&gt;]join -->
+<g id="edge5" class="edge">
+<title>op3-&gt;]join</title>
+<path fill="none" stroke="#000000" d="M171.2331,-266.8491C169.6914,-260.9788 168.0094,-254.5742 166.5699,-249.093"></path>
+<polygon fill="#000000" stroke="#000000" points="169.88,-247.9178 163.9546,-239.1348 163.1096,-249.6959 169.88,-247.9178"></polygon>
+<text text-anchor="middle" x="170.3895" y="-250" font-family="Helvetica,sans-Serif" font-size="10.00" fill="#000000"> </text>
+</g>
+<!-- op5 -->
+<g id="node5" class="node">
+<title>op5</title>
+<polygon fill="transparent" stroke="transparent" stroke-width="2" points="455,-575 333,-575 333,-539 455,-539 455,-575"></polygon>
+<text text-anchor="start" x="343.987" y="-553.2" font-family="Helvetica,sans-Serif" font-size="12.00" fill="#000000">Empaquetar Datos</text>
+<path fill="none" stroke="#000000" stroke-width="2" d="M345.3333,-540C345.3333,-540 442.6667,-540 442.6667,-540 448.3333,-540 454,-545.6667 454,-551.3333 454,-551.3333 454,-562.6667 454,-562.6667 454,-568.3333 448.3333,-574 442.6667,-574 442.6667,-574 345.3333,-574 345.3333,-574 339.6667,-574 334,-568.3333 334,-562.6667 334,-562.6667 334,-551.3333 334,-551.3333 334,-545.6667 339.6667,-540 345.3333,-540"></path>
+</g>
+<!-- op6 -->
+<g id="node6" class="node">
+<title>op6</title>
+<polygon fill="transparent" stroke="transparent" stroke-width="2" points="394,-486 304,-486 304,-450 394,-450 394,-486"></polygon>
+<text text-anchor="start" x="314.662" y="-464.2" font-family="Helvetica,sans-Serif" font-size="12.00" fill="#000000">Enviar Datos</text>
+<path fill="none" stroke="#000000" stroke-width="2" d="M316.3333,-451C316.3333,-451 381.6667,-451 381.6667,-451 387.3333,-451 393,-456.6667 393,-462.3333 393,-462.3333 393,-473.6667 393,-473.6667 393,-479.3333 387.3333,-485 381.6667,-485 381.6667,-485 316.3333,-485 316.3333,-485 310.6667,-485 305,-479.3333 305,-473.6667 305,-473.6667 305,-462.3333 305,-462.3333 305,-456.6667 310.6667,-451 316.3333,-451"></path>
+</g>
+<!-- op5&#45;&gt;op6 -->
+<g id="edge9" class="edge">
+<title>op5-&gt;op6</title>
+<path fill="none" stroke="#000000" d="M384.8936,-538.9895C378.5919,-526.5262 370.0863,-509.7041 362.9367,-495.5637"></path>
+<polygon fill="#000000" stroke="#000000" points="365.883,-493.634 358.2473,-486.2892 359.6361,-496.7926 365.883,-493.634"></polygon>
+<text text-anchor="middle" x="381.3895" y="-522" font-family="Helvetica,sans-Serif" font-size="10.00" fill="#000000"> </text>
+</g>
+<!-- op6&#45;&gt;op2 -->
+<g id="edge10" class="edge">
+<title>op6-&gt;op2</title>
+<path fill="none" stroke="#000000" d="M328.2718,-449.8846C313.7051,-437.1541 293.6471,-419.6244 275.449,-403.7202"></path>
+<polygon fill="#000000" stroke="#000000" points="277.6181,-400.9675 267.7852,-397.0223 273.0117,-406.2383 277.6181,-400.9675"></polygon>
+<text text-anchor="start" x="289" y="-408" font-family="Helvetica,sans-Serif" font-size="10.00" fill="#000000">MotorState = Idle &nbsp;&nbsp;</text>
+</g>
+<!-- Medir Lidar -->
+<g id="node10" class="node">
+<title>Medir Lidar</title>
+<polygon fill="transparent" stroke="transparent" stroke-width="2" points="97.5,-166 16.5,-166 16.5,-130 97.5,-130 97.5,-166"></polygon>
+<text text-anchor="start" x="27.5006" y="-144.2" font-family="Helvetica,sans-Serif" font-size="12.00" fill="#000000">Medir Lidar</text>
+<path fill="none" stroke="#000000" stroke-width="2" d="M28.8333,-131C28.8333,-131 85.1667,-131 85.1667,-131 90.8333,-131 96.5,-136.6667 96.5,-142.3333 96.5,-142.3333 96.5,-153.6667 96.5,-153.6667 96.5,-159.3333 90.8333,-165 85.1667,-165 85.1667,-165 28.8333,-165 28.8333,-165 23.1667,-165 17.5,-159.3333 17.5,-153.6667 17.5,-153.6667 17.5,-142.3333 17.5,-142.3333 17.5,-136.6667 23.1667,-131 28.8333,-131"></path>
+</g>
+<!-- ]join&#45;&gt;Medir Lidar -->
+<g id="edge6" class="edge">
+<title>]join-&gt;Medir Lidar</title>
+<path fill="none" stroke="#000000" d="M155.2154,-231.8724C144.296,-226.5879 124.0796,-216.0762 109,-204 97.9686,-195.1657 87.1141,-183.9873 78.1994,-173.9452"></path>
+<polygon fill="#000000" stroke="#000000" points="80.6894,-171.4739 71.4995,-166.2018 75.3958,-176.0541 80.6894,-171.4739"></polygon>
+<text text-anchor="middle" x="139.3895" y="-215" font-family="Helvetica,sans-Serif" font-size="10.00" fill="#000000"> </text>
+</g>
+<!-- Medir Sonar -->
+<g id="node11" class="node">
+<title>Medir Sonar</title>
+<polygon fill="transparent" stroke="transparent" stroke-width="2" points="206.5,-166 119.5,-166 119.5,-130 206.5,-130 206.5,-166"></polygon>
+<text text-anchor="start" x="130.8306" y="-144.2" font-family="Helvetica,sans-Serif" font-size="12.00" fill="#000000">Medir Sonar</text>
+<path fill="none" stroke="#000000" stroke-width="2" d="M131.8333,-131C131.8333,-131 194.1667,-131 194.1667,-131 199.8333,-131 205.5,-136.6667 205.5,-142.3333 205.5,-142.3333 205.5,-153.6667 205.5,-153.6667 205.5,-159.3333 199.8333,-165 194.1667,-165 194.1667,-165 131.8333,-165 131.8333,-165 126.1667,-165 120.5,-159.3333 120.5,-153.6667 120.5,-153.6667 120.5,-142.3333 120.5,-142.3333 120.5,-136.6667 126.1667,-131 131.8333,-131"></path>
+</g>
+<!-- ]join&#45;&gt;Medir Sonar -->
+<g id="edge7" class="edge">
+<title>]join-&gt;Medir Sonar</title>
+<path fill="none" stroke="#000000" d="M163,-231.7402C163,-222.2694 163,-196.7314 163,-176.3266"></path>
+<polygon fill="#000000" stroke="#000000" points="166.5001,-176.2363 163,-166.2364 159.5001,-176.2364 166.5001,-176.2363"></polygon>
+<text text-anchor="middle" x="164.3895" y="-215" font-family="Helvetica,sans-Serif" font-size="10.00" fill="#000000"> </text>
+</g>
+<!-- op4 -->
+<!-- note_op4 -->
+<g id="node12" class="node">
+<title>note_op4</title>
+<polygon fill="#ffffcc" stroke="#000000" points="398.6321,-113 247.3679,-113 247.3679,-69 404.6321,-69 404.6321,-107 398.6321,-113"></polygon>
+<polyline fill="none" stroke="#000000" points="398.6321,-113 398.6321,-107 "></polyline>
+<polyline fill="none" stroke="#000000" points="404.6321,-107 398.6321,-107 "></polyline>
+<text text-anchor="start" x="255.434" y="-100" font-family="Helvetica,sans-Serif" font-size="10.00" fill="#000000">Se inicia la medición de ambos</text>
+<text text-anchor="start" x="255.434" y="-88" font-family="Helvetica,sans-Serif" font-size="10.00" fill="#000000">sensores y se atiende por</text>
+<text text-anchor="start" x="255.434" y="-76" font-family="Helvetica,sans-Serif" font-size="10.00" fill="#000000">orden de finalización</text>
+</g>
+<!-- op4&#45;&gt;note_op4 -->
+<g id="edge1" class="edge">
+<title>op4-&gt;note_op4</title>
+<path fill="none" stroke="#000000" stroke-dasharray="5,2" d="M229.0703,-147.9587C230.7397,-146.9777 261.8229,-128.7123 288.3454,-113.1269"></path>
+</g>
+<!-- Guardar Medida -->
+<g id="node9" class="node">
+<title>Guardar Medida</title>
+<polygon fill="transparent" stroke="transparent" stroke-width="2" points="214,-52 106,-52 106,-16 214,-16 214,-52"></polygon>
+<text text-anchor="start" x="116.6584" y="-30.2" font-family="Helvetica,sans-Serif" font-size="12.00" fill="#000000">Guardar Medida</text>
+<path fill="none" stroke="#000000" stroke-width="2" d="M118.3333,-17C118.3333,-17 201.6667,-17 201.6667,-17 207.3333,-17 213,-22.6667 213,-28.3333 213,-28.3333 213,-39.6667 213,-39.6667 213,-45.3333 207.3333,-51 201.6667,-51 201.6667,-51 118.3333,-51 118.3333,-51 112.6667,-51 107,-45.3333 107,-39.6667 107,-39.6667 107,-28.3333 107,-28.3333 107,-22.6667 112.6667,-17 118.3333,-17"></path>
+</g>
+<!-- Guardar Medida&#45;&gt;op5 -->
+<g id="edge8" class="edge">
+<title>Guardar Medida-&gt;op5</title>
+<path fill="none" stroke="#000000" d="M214.2198,-37.4802C278.5383,-42.287 381.4063,-52.3095 416,-69 428.7403,-75.1468 439,-76.8544 439,-91 439,-468 439,-468 439,-468 439,-490.8534 427.0373,-513.8001 415.4477,-530.6687"></path>
+<polygon fill="#000000" stroke="#000000" points="412.5155,-528.7505 409.4864,-538.9032 418.1856,-532.8554 412.5155,-528.7505"></polygon>
+<text text-anchor="start" x="439" y="-250" font-family="Helvetica,sans-Serif" font-size="10.00" fill="#000000">Datos Listos &nbsp;&nbsp;</text>
+</g>
+<!-- Medir Lidar&#45;&gt;Guardar Medida -->
+<g id="edge11" class="edge">
+<title>Medir Lidar-&gt;Guardar Medida</title>
+<path fill="none" stroke="#000000" d="M60.7525,-129.6767C65.1462,-112.231 73.9533,-86.1602 89.984,-69 93.9658,-64.7376 98.5807,-60.9206 103.5044,-57.5194"></path>
+<polygon fill="#000000" stroke="#000000" points="105.4076,-60.4573 112.0248,-52.183 101.692,-54.5248 105.4076,-60.4573"></polygon>
+<text text-anchor="start" x="89" y="-88" font-family="Helvetica,sans-Serif" font-size="10.00" fill="#000000">Medida Lista &nbsp;&nbsp;</text>
+</g>
+<!-- Medir Sonar&#45;&gt;Guardar Medida -->
+<g id="edge12" class="edge">
+<title>Medir Sonar-&gt;Guardar Medida</title>
+<path fill="none" stroke="#000000" d="M162.5246,-129.9364C162.0469,-111.7827 161.3036,-83.536 160.747,-62.3859"></path>
+<polygon fill="#000000" stroke="#000000" points="164.245,-62.2611 160.4831,-52.3566 157.2474,-62.4453 164.245,-62.2611"></polygon>
+<text text-anchor="start" x="162" y="-88" font-family="Helvetica,sans-Serif" font-size="10.00" fill="#000000">Medida Lista &nbsp;&nbsp;</text>
+</g>
+</g>
+</svg>

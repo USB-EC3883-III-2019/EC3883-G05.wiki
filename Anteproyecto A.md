@@ -78,11 +78,11 @@ La interfaz gráfica se encargará de establecer la conexión por el puerto seri
 
 El usuario sera capaz de elegir en dicha interfaz, si desea visualizar el sistema de tipo SONAR, LIDAR o su fusión. Es por ello que la fusión de dichos sensores para mejorar la localización de objetos se hará en dicho programa, debido a que el poder de procesamiento en PC es mas alto comparado con el microcontrolador. Finalmente dicha interfaz mostrará al usuario la localización de objetos en su entorno en tiempo real.
 
-![](Imagenes/Anteproyecto/Diagrama_de_flujo_software.JPG)
+![](Imagenes/Anteproyecto/Diagrama_de_flujo_software.jpg)
 
 _Diagrama de flujo Software_
 
-![](Imagenes/Anteproyecto/Diagrama_de_flujo_desempaquetado.JPG)
+![](Imagenes/Anteproyecto/Diagrama_de_flujo_desempaquetado.jpg)
 
 _Diagrama de flujo Desempaquetado_
 

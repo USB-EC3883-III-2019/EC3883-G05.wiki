@@ -1,0 +1,167 @@
+<!DOCTYPE svg [<!ENTITY nbsp "&#160;">]><svg width="100%" height="534pt" viewBox="0.00 0.00 628.00 534.00" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink">
+<g id="graph0" class="graph" transform="scale(1 1) rotate(0) translate(4 530)">
+<title>state transitions</title>
+<polygon fill="#ffffff" stroke="transparent" points="-4,4 -4,-530 624,-530 624,4 -4,4"></polygon>
+<g id="clust1" class="cluster">
+<title>cluster_Interrupciones</title>
+<path fill="none" stroke="#000000" stroke-width="2" d="M20,-8C20,-8 600,-8 600,-8 606,-8 612,-14 612,-20 612,-20 612,-506 612,-506 612,-512 606,-518 600,-518 600,-518 20,-518 20,-518 14,-518 8,-512 8,-506 8,-506 8,-20 8,-20 8,-14 14,-8 20,-8"></path>
+<text text-anchor="start" x="268.6618" y="-499.2" font-family="Helvetica,sans-Serif" font-size="12.00" fill="#000000">Mueve el Motor</text>
+</g>
+<!-- Interrupciones -->
+<!-- initial -->
+<g id="node2" class="node">
+<title>initial</title>
+<ellipse fill="#000000" stroke="#000000" stroke-width="2" cx="341" cy="-474.5" rx="5.5" ry="5.5"></ellipse>
+</g>
+<!-- ^op1? -->
+<g id="node7" class="node">
+<title>^op1?</title>
+<polygon fill="transparent" stroke="#000000" stroke-width="2" points="341,-423 328.5,-410.5 341,-398 353.5,-410.5 341,-423"></polygon>
+<text text-anchor="middle" x="341" y="-407.5" font-family="Helvetica,sans-Serif" font-size="10.00" fill="#000000"> </text>
+</g>
+<!-- initial&#45;&gt;^op1? -->
+<g id="edge4" class="edge">
+<title>initial-&gt;^op1?</title>
+<path fill="none" stroke="#000000" d="M341,-468.5938C341,-460.6477 341,-446.0597 341,-433.4907"></path>
+<polygon fill="#000000" stroke="#000000" points="344.5001,-433.1825 341,-423.1826 337.5001,-433.1826 344.5001,-433.1825"></polygon>
+<text text-anchor="middle" x="342.3895" y="-443" font-family="Helvetica,sans-Serif" font-size="10.00" fill="#000000"> </text>
+</g>
+<!-- op4 -->
+<g id="node3" class="node">
+<title>op4</title>
+<polygon fill="transparent" stroke="transparent" stroke-width="2" points="248,-281 16,-281 16,-245 248,-245 248,-281"></polygon>
+<text text-anchor="start" x="26.9814" y="-259.2" font-family="Helvetica,sans-Serif" font-size="12.00" fill="#000000">Cambia el sentido de giro a anti-horario</text>
+<path fill="none" stroke="#000000" stroke-width="2" d="M28.3333,-246C28.3333,-246 235.6667,-246 235.6667,-246 241.3333,-246 247,-251.6667 247,-257.3333 247,-257.3333 247,-268.6667 247,-268.6667 247,-274.3333 241.3333,-280 235.6667,-280 235.6667,-280 28.3333,-280 28.3333,-280 22.6667,-280 17,-274.3333 17,-268.6667 17,-268.6667 17,-257.3333 17,-257.3333 17,-251.6667 22.6667,-246 28.3333,-246"></path>
+</g>
+<!-- op6 -->
+<g id="node5" class="node">
+<title>op6</title>
+<polygon fill="transparent" stroke="transparent" stroke-width="2" points="413,-199 265,-199 265,-163 413,-163 413,-199"></polygon>
+<text text-anchor="start" x="275.988" y="-177.2" font-family="Helvetica,sans-Serif" font-size="12.00" fill="#000000">Mover el motor un paso</text>
+<path fill="none" stroke="#000000" stroke-width="2" d="M277.3333,-164C277.3333,-164 400.6667,-164 400.6667,-164 406.3333,-164 412,-169.6667 412,-175.3333 412,-175.3333 412,-186.6667 412,-186.6667 412,-192.3333 406.3333,-198 400.6667,-198 400.6667,-198 277.3333,-198 277.3333,-198 271.6667,-198 266,-192.3333 266,-186.6667 266,-186.6667 266,-175.3333 266,-175.3333 266,-169.6667 271.6667,-164 277.3333,-164"></path>
+</g>
+<!-- op4&#45;&gt;op6 -->
+<g id="edge9" class="edge">
+<title>op4-&gt;op6</title>
+<path fill="none" stroke="#000000" d="M177.6833,-244.9032C209.0005,-232.4974 250.7161,-215.9724 283.8804,-202.8348"></path>
+<polygon fill="#000000" stroke="#000000" points="285.4253,-205.9875 293.4334,-199.0505 282.8472,-199.4795 285.4253,-205.9875"></polygon>
+<text text-anchor="middle" x="250.3895" y="-219" font-family="Helvetica,sans-Serif" font-size="10.00" fill="#000000"> </text>
+</g>
+<!-- op5 -->
+<g id="node4" class="node">
+<title>op5</title>
+<polygon fill="transparent" stroke="transparent" stroke-width="2" points="541,-281 333,-281 333,-245 541,-245 541,-281"></polygon>
+<text text-anchor="start" x="343.6484" y="-259.2" font-family="Helvetica,sans-Serif" font-size="12.00" fill="#000000">Cambia el sentido de giro a horario</text>
+<path fill="none" stroke="#000000" stroke-width="2" d="M345.3333,-246C345.3333,-246 528.6667,-246 528.6667,-246 534.3333,-246 540,-251.6667 540,-257.3333 540,-257.3333 540,-268.6667 540,-268.6667 540,-274.3333 534.3333,-280 528.6667,-280 528.6667,-280 345.3333,-280 345.3333,-280 339.6667,-280 334,-274.3333 334,-268.6667 334,-268.6667 334,-257.3333 334,-257.3333 334,-251.6667 339.6667,-246 345.3333,-246"></path>
+</g>
+<!-- op5&#45;&gt;op6 -->
+<g id="edge10" class="edge">
+<title>op5-&gt;op6</title>
+<path fill="none" stroke="#000000" d="M415.2506,-244.8015C401.5479,-233.336 383.6763,-218.3822 368.6796,-205.8339"></path>
+<polygon fill="#000000" stroke="#000000" points="370.604,-202.8806 360.6886,-199.1476 366.1119,-208.2491 370.604,-202.8806"></polygon>
+<text text-anchor="middle" x="395.3895" y="-219" font-family="Helvetica,sans-Serif" font-size="10.00" fill="#000000"> </text>
+</g>
+<!-- op7 -->
+<g id="node6" class="node">
+<title>op7</title>
+<polygon fill="transparent" stroke="transparent" stroke-width="2" points="399,-117 279,-117 279,-81 399,-81 399,-117"></polygon>
+<text text-anchor="start" x="289.6488" y="-95.2" font-family="Helvetica,sans-Serif" font-size="12.00" fill="#000000">MotorState &lt;= Idle</text>
+<path fill="none" stroke="#000000" stroke-width="2" d="M291.3333,-82C291.3333,-82 386.6667,-82 386.6667,-82 392.3333,-82 398,-87.6667 398,-93.3333 398,-93.3333 398,-104.6667 398,-104.6667 398,-110.3333 392.3333,-116 386.6667,-116 386.6667,-116 291.3333,-116 291.3333,-116 285.6667,-116 280,-110.3333 280,-104.6667 280,-104.6667 280,-93.3333 280,-93.3333 280,-87.6667 285.6667,-82 291.3333,-82"></path>
+</g>
+<!-- op6&#45;&gt;op7 -->
+<g id="edge11" class="edge">
+<title>op6-&gt;op7</title>
+<path fill="none" stroke="#000000" d="M339,-162.8015C339,-152.3976 339,-139.1215 339,-127.3768"></path>
+<polygon fill="#000000" stroke="#000000" points="342.5001,-127.1476 339,-117.1476 335.5001,-127.1476 342.5001,-127.1476"></polygon>
+<text text-anchor="middle" x="340.3895" y="-137" font-family="Helvetica,sans-Serif" font-size="10.00" fill="#000000"> </text>
+</g>
+<!-- final -->
+<g id="node10" class="node">
+<title>final</title>
+<ellipse fill="#000000" stroke="#000000" stroke-width="2" cx="339" cy="-25.5" rx="5.5" ry="5.5"></ellipse>
+<ellipse fill="none" stroke="#000000" stroke-width="2" cx="339" cy="-25.5" rx="9.5" ry="9.5"></ellipse>
+</g>
+<!-- op7&#45;&gt;final -->
+<g id="edge12" class="edge">
+<title>op7-&gt;final</title>
+<path fill="none" stroke="#000000" d="M339,-80.8315C339,-70.1042 339,-56.5104 339,-45.4815"></path>
+<polygon fill="#000000" stroke="#000000" points="342.5001,-45.1442 339,-35.1442 335.5001,-45.1443 342.5001,-45.1442"></polygon>
+<text text-anchor="middle" x="340.3895" y="-55" font-family="Helvetica,sans-Serif" font-size="10.00" fill="#000000"> </text>
+</g>
+<!-- ^op1?&#45;&gt;^op1? -->
+<g id="edge1" class="edge">
+<title>^op1?-&gt;^op1?</title>
+<path fill="none" stroke="transparent" d="M350.889,-413.253C362.2916,-415.2067 375.5,-414.2891 375.5,-410.5 375.5,-407.8062 368.824,-406.5637 360.8672,-406.7725"></path>
+<polygon fill="transparent" stroke="transparent" points="360.5014,-403.2915 350.889,-407.747 361.1818,-410.2584 360.5014,-403.2915"></polygon>
+<text text-anchor="start" x="375.5" y="-407.5" font-family="Helvetica,sans-Serif" font-size="10.00" fill="#000000">¿Sentido de giro horario?</text>
+</g>
+<!-- ^op2? -->
+<g id="node8" class="node">
+<title>^op2?</title>
+<polygon fill="transparent" stroke="#000000" stroke-width="2" points="243,-352 230.5,-339.5 243,-327 255.5,-339.5 243,-352"></polygon>
+<text text-anchor="middle" x="243" y="-336.5" font-family="Helvetica,sans-Serif" font-size="10.00" fill="#000000"> </text>
+</g>
+<!-- ^op1?&#45;&gt;^op2? -->
+<g id="edge5" class="edge">
+<title>^op1?-&gt;^op2?</title>
+<path fill="none" stroke="#000000" d="M333.6341,-405.1635C317.8136,-393.7017 280.2849,-366.5126 258.8087,-350.9533"></path>
+<polygon fill="#000000" stroke="#000000" points="260.6029,-347.9311 250.4514,-344.8985 256.496,-353.5998 260.6029,-347.9311"></polygon>
+<text text-anchor="start" x="300" y="-372" font-family="Helvetica,sans-Serif" font-size="10.00" fill="#000000">yes &nbsp;&nbsp;</text>
+</g>
+<!-- ^op3? -->
+<g id="node9" class="node">
+<title>^op3?</title>
+<polygon fill="transparent" stroke="#000000" stroke-width="2" points="442,-352 429.5,-339.5 442,-327 454.5,-339.5 442,-352"></polygon>
+<text text-anchor="middle" x="442" y="-336.5" font-family="Helvetica,sans-Serif" font-size="10.00" fill="#000000"> </text>
+</g>
+<!-- ^op1?&#45;&gt;^op3? -->
+<g id="edge6" class="edge">
+<title>^op1?-&gt;^op3?</title>
+<path fill="none" stroke="#000000" d="M348.5914,-405.1635C365.0496,-393.5939 404.3035,-365.9996 426.3276,-350.5172"></path>
+<polygon fill="#000000" stroke="#000000" points="428.4269,-353.3198 434.595,-344.7055 424.4012,-347.5932 428.4269,-353.3198"></polygon>
+<text text-anchor="start" x="399" y="-372" font-family="Helvetica,sans-Serif" font-size="10.00" fill="#000000">no &nbsp;&nbsp;</text>
+</g>
+<!-- ^op2?&#45;&gt;op4 -->
+<g id="edge7" class="edge">
+<title>^op2?-&gt;op4</title>
+<path fill="none" stroke="#000000" d="M235.3705,-334.2418C221.4375,-324.6393 191.0783,-303.7161 166.8461,-287.0156"></path>
+<polygon fill="#000000" stroke="#000000" points="168.7875,-284.1029 158.5674,-281.31 164.8152,-289.8666 168.7875,-284.1029"></polygon>
+<text text-anchor="start" x="198" y="-301" font-family="Helvetica,sans-Serif" font-size="10.00" fill="#000000">yes &nbsp;&nbsp;</text>
+</g>
+<!-- ^op2?&#45;&gt;op6 -->
+<g id="edge8" class="edge">
+<title>^op2?-&gt;op6</title>
+<path fill="none" stroke="#000000" d="M253.3916,-336.9709C267.7751,-332.7778 292,-322.9088 292,-304 292,-304 292,-304 292,-222 292,-216.3152 293.9767,-211.2378 297.1193,-206.7576"></path>
+<polygon fill="#000000" stroke="#000000" points="299.7274,-209.0919 303.8601,-199.3363 294.5457,-204.3854 299.7274,-209.0919"></polygon>
+<text text-anchor="start" x="292" y="-260" font-family="Helvetica,sans-Serif" font-size="10.00" fill="#000000">no &nbsp;&nbsp;</text>
+</g>
+<!-- ^op2?&#45;&gt;^op2? -->
+<g id="edge2" class="edge">
+<title>^op2?-&gt;^op2?</title>
+<path fill="none" stroke="transparent" d="M252.889,-342.253C264.2916,-344.2067 277.5,-343.2891 277.5,-339.5 277.5,-336.8062 270.824,-335.5637 262.8672,-335.7725"></path>
+<polygon fill="transparent" stroke="transparent" points="262.5014,-332.2915 252.889,-336.747 263.1818,-339.2584 262.5014,-332.2915"></polygon>
+<text text-anchor="start" x="277.5" y="-336.5" font-family="Helvetica,sans-Serif" font-size="10.00" fill="#000000">¿Se llegó al límite superior?</text>
+</g>
+<!-- ^op3?&#45;&gt;op5 -->
+<g id="edge13" class="edge">
+<title>^op3?-&gt;op5</title>
+<path fill="none" stroke="#000000" d="M441.2188,-327.5469C440.5836,-317.8291 439.6616,-303.7223 438.8414,-291.1734"></path>
+<polygon fill="#000000" stroke="#000000" points="442.3298,-290.8798 438.1849,-281.1294 435.3447,-291.3364 442.3298,-290.8798"></polygon>
+<text text-anchor="start" x="439" y="-301" font-family="Helvetica,sans-Serif" font-size="10.00" fill="#000000">yes &nbsp;&nbsp;</text>
+</g>
+<!-- ^op3?&#45;&gt;op6 -->
+<g id="edge14" class="edge">
+<title>^op3?-&gt;op6</title>
+<path fill="none" stroke="#000000" d="M454.1921,-339.0749C488.7735,-337.5408 585,-330.859 585,-304 585,-304 585,-304 585,-222 585,-205.2091 494.6773,-193.7131 423.4925,-187.2601"></path>
+<polygon fill="#000000" stroke="#000000" points="423.4112,-183.7394 413.1417,-186.3446 422.7944,-190.7121 423.4112,-183.7394"></polygon>
+<text text-anchor="start" x="585" y="-260" font-family="Helvetica,sans-Serif" font-size="10.00" fill="#000000">no &nbsp;&nbsp;</text>
+</g>
+<!-- ^op3?&#45;&gt;^op3? -->
+<g id="edge3" class="edge">
+<title>^op3?-&gt;^op3?</title>
+<path fill="none" stroke="transparent" d="M451.889,-342.253C463.2916,-344.2067 476.5,-343.2891 476.5,-339.5 476.5,-336.8062 469.824,-335.5637 461.8672,-335.7725"></path>
+<polygon fill="transparent" stroke="transparent" points="461.5014,-332.2915 451.889,-336.747 462.1818,-339.2584 461.5014,-332.2915"></polygon>
+<text text-anchor="start" x="476.5" y="-336.5" font-family="Helvetica,sans-Serif" font-size="10.00" fill="#000000">¿Se llegó al límite inferior?</text>
+</g>
+</g>
+</svg>

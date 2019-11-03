@@ -16,9 +16,9 @@ Para completar los requerimientos es necesario el diseño y prueba del hardware 
 
 ## Contenido:
 
-* [Hardware](https://github.com/USB-EC3883-III-2019/EC3883-G05/wiki/Hardware)
-* [Firmware](https://github.com/USB-EC3883-III-2019/EC3883-G05/wiki/Firmware)
-* [Software](https://github.com/USB-EC3883-III-2019/EC3883-G05/wiki/Software)
+* [Hardware](https://github.com/USB-EC3883-III-2019/EC3883-G05/wiki/Hardware_A)
+* [Firmware](https://github.com/USB-EC3883-III-2019/EC3883-G05/wiki/Firmware_A)
+* [Software](https://github.com/USB-EC3883-III-2019/EC3883-G05/wiki/Software_A)
 
 ## Ejecución del proyecto:
 En la siguiente imagen se muestra el montaje final de nuestra implementación del hardware, donde se puede observar en la parte superior el circuito regulador a 5 voltios, además de los respectivos circuitos de acondicionamiento y protección para cada sensor implementado.

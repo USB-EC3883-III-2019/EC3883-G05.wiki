@@ -16,6 +16,7 @@ Podemos observar que una vez que incia el programa, primero se configura el puer
 
 ### Desentramado
 La decodificación de la trama es un aspecto muy importante, debido a que si no es recibida la data en el orden correcto y si tampoco es decodificada en el orden correcto, podemos obtener lecturas erróneas o errores en la gráfica bastantes notables. Para sincronizar la data que llega directamente del buffer, se utiliza el algoritmo mostrado a continuación.
+
 ![Diagrama de flujo desempaquetado](Imagenes/Anteproyecto/Diagrama_de_flujo_desempaquetado.jpg)
 
 _Diagrama de flujo desentramado_

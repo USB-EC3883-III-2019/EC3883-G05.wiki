@@ -1,0 +1,182 @@
+<!DOCTYPE svg [<!ENTITY nbsp "&#160;">]><svg width="100%" height="700pt" viewBox="0.00 0.00 618.00 700.00" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink">
+<g id="graph0" class="graph" transform="scale(1 1) rotate(0) translate(4 696)">
+<title>state transitions</title>
+<polygon fill="#ffffff" stroke="transparent" points="-4,4 -4,-696 614,-696 614,4 -4,4"></polygon>
+<g id="clust1" class="cluster">
+<title>cluster_Interrupciones.parallel</title>
+<path fill="none" stroke="#000000" stroke-width="2" d="M20,-8C20,-8 590,-8 590,-8 596,-8 602,-14 602,-20 602,-20 602,-672 602,-672 602,-678 596,-684 590,-684 590,-684 20,-684 20,-684 14,-684 8,-678 8,-672 8,-672 8,-20 8,-20 8,-14 14,-8 20,-8"></path>
+<text text-anchor="start" x="266.9912" y="-665.2" font-family="Helvetica,sans-Serif" font-size="12.00" fill="#000000">Interrupciones</text>
+</g>
+<g id="clust2" class="cluster">
+<title>cluster_MotorTimer</title>
+<polygon fill="none" stroke="#000000" stroke-dasharray="5,2" points="448,-361.5 448,-646 594,-646 594,-361.5 448,-361.5"></polygon>
+<text text-anchor="start" x="490.84" y="-627.2" font-family="Helvetica,sans-Serif" font-size="12.00" fill="#000000">MotorTimer</text>
+</g>
+<g id="clust3" class="cluster">
+<title>cluster_Lidar_OnEnd</title>
+<polygon fill="none" stroke="#000000" stroke-dasharray="5,2" points="250,-243.5 250,-646 440,-646 440,-243.5 250,-243.5"></polygon>
+<text text-anchor="start" x="309.6546" y="-627.2" font-family="Helvetica,sans-Serif" font-size="12.00" fill="#000000">Lidar_OnEnd</text>
+</g>
+<g id="clust4" class="cluster">
+<title>cluster_Sonar_OnEnd</title>
+<polygon fill="none" stroke="#000000" stroke-dasharray="5,2" points="24,-16 24,-646 242,-646 242,-16 24,-16"></polygon>
+<text text-anchor="start" x="94.9846" y="-627.2" font-family="Helvetica,sans-Serif" font-size="12.00" fill="#000000">Sonar_OnEnd</text>
+</g>
+<!-- Interrupciones.parallel -->
+<!-- MotorTimer -->
+<!-- initial1 -->
+<g id="node3" class="node">
+<title>initial1</title>
+<ellipse fill="#000000" stroke="#000000" stroke-width="2" cx="521" cy="-602.5" rx="5.5" ry="5.5"></ellipse>
+</g>
+<!-- op1 -->
+<g id="node4" class="node">
+<title>op1</title>
+<polygon fill="transparent" stroke="transparent" stroke-width="2" points="585.5,-515 456.5,-515 456.5,-479 585.5,-479 585.5,-515"></polygon>
+<text text-anchor="start" x="467.9842" y="-493.2" font-family="Helvetica,sans-Serif" font-size="12.00" fill="#000000">MotorState = Ready</text>
+<path fill="none" stroke="#000000" stroke-width="2" d="M468.8333,-480C468.8333,-480 573.1667,-480 573.1667,-480 578.8333,-480 584.5,-485.6667 584.5,-491.3333 584.5,-491.3333 584.5,-502.6667 584.5,-502.6667 584.5,-508.3333 578.8333,-514 573.1667,-514 573.1667,-514 468.8333,-514 468.8333,-514 463.1667,-514 457.5,-508.3333 457.5,-502.6667 457.5,-502.6667 457.5,-491.3333 457.5,-491.3333 457.5,-485.6667 463.1667,-480 468.8333,-480"></path>
+</g>
+<!-- initial1&#45;&gt;op1 -->
+<g id="edge1" class="edge">
+<title>initial1-&gt;op1</title>
+<path fill="none" stroke="#000000" d="M521,-596.8288C521,-592.1736 521,-585.4097 521,-579.5 521,-579.5 521,-579.5 521,-532.5 521,-530.1079 521,-527.6252 521,-525.1342"></path>
+<polygon fill="#000000" stroke="#000000" points="524.5001,-525.0597 521,-515.0598 517.5001,-525.0598 524.5001,-525.0597"></polygon>
+<text text-anchor="middle" x="522.3895" y="-553" font-family="Helvetica,sans-Serif" font-size="10.00" fill="#000000"> </text>
+</g>
+<!-- final1 -->
+<g id="node5" class="node">
+<title>final1</title>
+<ellipse fill="#000000" stroke="#000000" stroke-width="2" cx="521" cy="-379" rx="5.5" ry="5.5"></ellipse>
+<ellipse fill="none" stroke="#000000" stroke-width="2" cx="521" cy="-379" rx="9.5" ry="9.5"></ellipse>
+</g>
+<!-- op1&#45;&gt;final1 -->
+<g id="edge2" class="edge">
+<title>op1-&gt;final1</title>
+<path fill="none" stroke="#000000" d="M521,-478.9402C521,-473.3497 521,-467.1701 521,-461.5 521,-461.5 521,-461.5 521,-414.5 521,-409.4404 521,-403.9752 521,-398.8848"></path>
+<polygon fill="#000000" stroke="#000000" points="524.5001,-398.643 521,-388.643 517.5001,-398.643 524.5001,-398.643"></polygon>
+<text text-anchor="middle" x="522.3895" y="-435" font-family="Helvetica,sans-Serif" font-size="10.00" fill="#000000"> </text>
+</g>
+<!-- Lidar_OnEnd -->
+<!-- initial2 -->
+<g id="node7" class="node">
+<title>initial2</title>
+<ellipse fill="#000000" stroke="#000000" stroke-width="2" cx="345" cy="-602.5" rx="5.5" ry="5.5"></ellipse>
+</g>
+<!-- op2 -->
+<g id="node8" class="node">
+<title>op2</title>
+<polygon fill="transparent" stroke="transparent" stroke-width="2" points="431.5,-515 258.5,-515 258.5,-479 431.5,-479 431.5,-515"></polygon>
+<text text-anchor="start" x="269.8136" y="-493.2" font-family="Helvetica,sans-Serif" font-size="12.00" fill="#000000">LidarValue &lt;= Valor de ADC</text>
+<path fill="none" stroke="#000000" stroke-width="2" d="M270.8333,-480C270.8333,-480 419.1667,-480 419.1667,-480 424.8333,-480 430.5,-485.6667 430.5,-491.3333 430.5,-491.3333 430.5,-502.6667 430.5,-502.6667 430.5,-508.3333 424.8333,-514 419.1667,-514 419.1667,-514 270.8333,-514 270.8333,-514 265.1667,-514 259.5,-508.3333 259.5,-502.6667 259.5,-502.6667 259.5,-491.3333 259.5,-491.3333 259.5,-485.6667 265.1667,-480 270.8333,-480"></path>
+</g>
+<!-- initial2&#45;&gt;op2 -->
+<g id="edge3" class="edge">
+<title>initial2-&gt;op2</title>
+<path fill="none" stroke="#000000" d="M345,-596.8288C345,-592.1736 345,-585.4097 345,-579.5 345,-579.5 345,-579.5 345,-532.5 345,-530.1079 345,-527.6252 345,-525.1342"></path>
+<polygon fill="#000000" stroke="#000000" points="348.5001,-525.0597 345,-515.0598 341.5001,-525.0598 348.5001,-525.0597"></polygon>
+<text text-anchor="middle" x="346.3895" y="-553" font-family="Helvetica,sans-Serif" font-size="10.00" fill="#000000"> </text>
+</g>
+<!-- op3 -->
+<g id="node9" class="node">
+<title>op3</title>
+<polygon fill="transparent" stroke="transparent" stroke-width="2" points="418.5,-397 271.5,-397 271.5,-361 418.5,-361 418.5,-397"></polygon>
+<text text-anchor="start" x="282.9812" y="-375.2" font-family="Helvetica,sans-Serif" font-size="12.00" fill="#000000">Medida de Lidar = Lista</text>
+<path fill="none" stroke="#000000" stroke-width="2" d="M283.8333,-362C283.8333,-362 406.1667,-362 406.1667,-362 411.8333,-362 417.5,-367.6667 417.5,-373.3333 417.5,-373.3333 417.5,-384.6667 417.5,-384.6667 417.5,-390.3333 411.8333,-396 406.1667,-396 406.1667,-396 283.8333,-396 283.8333,-396 278.1667,-396 272.5,-390.3333 272.5,-384.6667 272.5,-384.6667 272.5,-373.3333 272.5,-373.3333 272.5,-367.6667 278.1667,-362 283.8333,-362"></path>
+</g>
+<!-- op2&#45;&gt;op3 -->
+<g id="edge4" class="edge">
+<title>op2-&gt;op3</title>
+<path fill="none" stroke="#000000" d="M345,-478.9402C345,-473.3497 345,-467.1701 345,-461.5 345,-461.5 345,-461.5 345,-414.5 345,-412.1079 345,-409.6252 345,-407.1342"></path>
+<polygon fill="#000000" stroke="#000000" points="348.5001,-407.0597 345,-397.0598 341.5001,-407.0598 348.5001,-407.0597"></polygon>
+<text text-anchor="middle" x="346.3895" y="-435" font-family="Helvetica,sans-Serif" font-size="10.00" fill="#000000"> </text>
+</g>
+<!-- final2 -->
+<g id="node10" class="node">
+<title>final2</title>
+<ellipse fill="#000000" stroke="#000000" stroke-width="2" cx="345" cy="-261" rx="5.5" ry="5.5"></ellipse>
+<ellipse fill="none" stroke="#000000" stroke-width="2" cx="345" cy="-261" rx="9.5" ry="9.5"></ellipse>
+</g>
+<!-- op3&#45;&gt;final2 -->
+<g id="edge5" class="edge">
+<title>op3-&gt;final2</title>
+<path fill="none" stroke="#000000" d="M345,-360.9402C345,-355.3497 345,-349.1701 345,-343.5 345,-343.5 345,-343.5 345,-296.5 345,-291.4404 345,-285.9752 345,-280.8848"></path>
+<polygon fill="#000000" stroke="#000000" points="348.5001,-280.643 345,-270.643 341.5001,-280.643 348.5001,-280.643"></polygon>
+<text text-anchor="middle" x="346.3895" y="-317" font-family="Helvetica,sans-Serif" font-size="10.00" fill="#000000"> </text>
+</g>
+<!-- Sonar_OnEnd -->
+<!-- initial3 -->
+<g id="node12" class="node">
+<title>initial3</title>
+<ellipse fill="#000000" stroke="#000000" stroke-width="2" cx="133" cy="-602.5" rx="5.5" ry="5.5"></ellipse>
+</g>
+<!-- op4 -->
+<g id="node13" class="node">
+<title>op4</title>
+<polygon fill="transparent" stroke="transparent" stroke-width="2" points="234,-515 32,-515 32,-479 234,-479 234,-515"></polygon>
+<text text-anchor="start" x="42.6346" y="-493.2" font-family="Helvetica,sans-Serif" font-size="12.00" fill="#000000">SonarValue &lt;= Valor de Contador</text>
+<path fill="none" stroke="#000000" stroke-width="2" d="M44.3333,-480C44.3333,-480 221.6667,-480 221.6667,-480 227.3333,-480 233,-485.6667 233,-491.3333 233,-491.3333 233,-502.6667 233,-502.6667 233,-508.3333 227.3333,-514 221.6667,-514 221.6667,-514 44.3333,-514 44.3333,-514 38.6667,-514 33,-508.3333 33,-502.6667 33,-502.6667 33,-491.3333 33,-491.3333 33,-485.6667 38.6667,-480 44.3333,-480"></path>
+</g>
+<!-- initial3&#45;&gt;op4 -->
+<g id="edge6" class="edge">
+<title>initial3-&gt;op4</title>
+<path fill="none" stroke="#000000" d="M133,-596.8288C133,-592.1736 133,-585.4097 133,-579.5 133,-579.5 133,-579.5 133,-532.5 133,-530.1079 133,-527.6252 133,-525.1342"></path>
+<polygon fill="#000000" stroke="#000000" points="136.5001,-525.0597 133,-515.0598 129.5001,-525.0598 136.5001,-525.0597"></polygon>
+<text text-anchor="middle" x="134.3895" y="-553" font-family="Helvetica,sans-Serif" font-size="10.00" fill="#000000"> </text>
+</g>
+<!-- op5 -->
+<g id="node14" class="node">
+<title>op5</title>
+<polygon fill="transparent" stroke="transparent" stroke-width="2" points="196,-397 70,-397 70,-361 196,-361 196,-397"></polygon>
+<text text-anchor="start" x="80.9848" y="-375.2" font-family="Helvetica,sans-Serif" font-size="12.00" fill="#000000">Detiene el contador</text>
+<path fill="none" stroke="#000000" stroke-width="2" d="M82.3333,-362C82.3333,-362 183.6667,-362 183.6667,-362 189.3333,-362 195,-367.6667 195,-373.3333 195,-373.3333 195,-384.6667 195,-384.6667 195,-390.3333 189.3333,-396 183.6667,-396 183.6667,-396 82.3333,-396 82.3333,-396 76.6667,-396 71,-390.3333 71,-384.6667 71,-384.6667 71,-373.3333 71,-373.3333 71,-367.6667 76.6667,-362 82.3333,-362"></path>
+</g>
+<!-- op4&#45;&gt;op5 -->
+<g id="edge7" class="edge">
+<title>op4-&gt;op5</title>
+<path fill="none" stroke="#000000" d="M133,-478.9402C133,-473.3497 133,-467.1701 133,-461.5 133,-461.5 133,-461.5 133,-414.5 133,-412.1079 133,-409.6252 133,-407.1342"></path>
+<polygon fill="#000000" stroke="#000000" points="136.5001,-407.0597 133,-397.0598 129.5001,-407.0598 136.5001,-407.0597"></polygon>
+<text text-anchor="middle" x="134.3895" y="-435" font-family="Helvetica,sans-Serif" font-size="10.00" fill="#000000"> </text>
+</g>
+<!-- op6 -->
+<g id="node15" class="node">
+<title>op6</title>
+<polygon fill="transparent" stroke="transparent" stroke-width="2" points="197.5,-279 68.5,-279 68.5,-243 197.5,-243 197.5,-279"></polygon>
+<text text-anchor="start" x="79.8162" y="-257.2" font-family="Helvetica,sans-Serif" font-size="12.00" fill="#000000">Resetea el contador</text>
+<path fill="none" stroke="#000000" stroke-width="2" d="M80.8333,-244C80.8333,-244 185.1667,-244 185.1667,-244 190.8333,-244 196.5,-249.6667 196.5,-255.3333 196.5,-255.3333 196.5,-266.6667 196.5,-266.6667 196.5,-272.3333 190.8333,-278 185.1667,-278 185.1667,-278 80.8333,-278 80.8333,-278 75.1667,-278 69.5,-272.3333 69.5,-266.6667 69.5,-266.6667 69.5,-255.3333 69.5,-255.3333 69.5,-249.6667 75.1667,-244 80.8333,-244"></path>
+</g>
+<!-- op5&#45;&gt;op6 -->
+<g id="edge8" class="edge">
+<title>op5-&gt;op6</title>
+<path fill="none" stroke="#000000" d="M133,-360.9402C133,-355.3497 133,-349.1701 133,-343.5 133,-343.5 133,-343.5 133,-296.5 133,-294.1079 133,-291.6252 133,-289.1342"></path>
+<polygon fill="#000000" stroke="#000000" points="136.5001,-289.0597 133,-279.0598 129.5001,-289.0598 136.5001,-289.0597"></polygon>
+<text text-anchor="middle" x="134.3895" y="-317" font-family="Helvetica,sans-Serif" font-size="10.00" fill="#000000"> </text>
+</g>
+<!-- op7 -->
+<g id="node16" class="node">
+<title>op7</title>
+<polygon fill="transparent" stroke="transparent" stroke-width="2" points="209,-161 57,-161 57,-125 209,-125 209,-161"></polygon>
+<text text-anchor="start" x="67.8112" y="-139.2" font-family="Helvetica,sans-Serif" font-size="12.00" fill="#000000">Medida de Sonar = Lista</text>
+<path fill="none" stroke="#000000" stroke-width="2" d="M69.3333,-126C69.3333,-126 196.6667,-126 196.6667,-126 202.3333,-126 208,-131.6667 208,-137.3333 208,-137.3333 208,-148.6667 208,-148.6667 208,-154.3333 202.3333,-160 196.6667,-160 196.6667,-160 69.3333,-160 69.3333,-160 63.6667,-160 58,-154.3333 58,-148.6667 58,-148.6667 58,-137.3333 58,-137.3333 58,-131.6667 63.6667,-126 69.3333,-126"></path>
+</g>
+<!-- op6&#45;&gt;op7 -->
+<g id="edge9" class="edge">
+<title>op6-&gt;op7</title>
+<path fill="none" stroke="#000000" d="M133,-242.9402C133,-237.3497 133,-231.1701 133,-225.5 133,-225.5 133,-225.5 133,-178.5 133,-176.1079 133,-173.6252 133,-171.1342"></path>
+<polygon fill="#000000" stroke="#000000" points="136.5001,-171.0597 133,-161.0598 129.5001,-171.0598 136.5001,-171.0597"></polygon>
+<text text-anchor="middle" x="134.3895" y="-199" font-family="Helvetica,sans-Serif" font-size="10.00" fill="#000000"> </text>
+</g>
+<!-- final3 -->
+<g id="node17" class="node">
+<title>final3</title>
+<ellipse fill="#000000" stroke="#000000" stroke-width="2" cx="133" cy="-33.5" rx="5.5" ry="5.5"></ellipse>
+<ellipse fill="none" stroke="#000000" stroke-width="2" cx="133" cy="-33.5" rx="9.5" ry="9.5"></ellipse>
+</g>
+<!-- op7&#45;&gt;final3 -->
+<g id="edge10" class="edge">
+<title>op7-&gt;final3</title>
+<path fill="none" stroke="#000000" d="M133,-124.9402C133,-119.3497 133,-113.1701 133,-107.5 133,-107.5 133,-107.5 133,-60.5 133,-58.1768 133,-55.7411 133,-53.3236"></path>
+<polygon fill="#000000" stroke="#000000" points="136.5001,-53.2479 133,-43.2479 129.5001,-53.248 136.5001,-53.2479"></polygon>
+<text text-anchor="middle" x="134.3895" y="-81" font-family="Helvetica,sans-Serif" font-size="10.00" fill="#000000"> </text>
+</g>
+</g>
+</svg>
