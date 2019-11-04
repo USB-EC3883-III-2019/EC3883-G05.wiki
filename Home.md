@@ -1,4 +1,3 @@
-# EC3883-G05
 Wiki para la materia cursada en el período Septiembre-Diciembre 2019, EC3883-Laboratorio de proyectos III de la carrera Ingeniería Electrónica de la Universidad Simón Bolívar.
 
 # Integrantes del equipo
