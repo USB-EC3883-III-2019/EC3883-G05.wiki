@@ -32,9 +32,8 @@ _Montaje sensores/motor_
 ![Montaje de prueba](Imagenes/Proyecto/Montaje_Prueba.jpg)  
 _Montaje Prueba_  
 
-En las siguientes imágenes podemos observar las diferentes estrategias de detección implementadas dentro de la interfaz gráfica. Queda evidenciado que mediante la estrategia de "Fusión", se logra una mejor medicion debido a la estrategia de comparar la data de cada uno de los sensores.
-
-Por último observamos el archivo de log, con las mediciones de los diferentes tipos de estrategias.  
+En las siguientes imágenes podemos observar las diferentes estrategias de detección implementadas dentro de la interfaz gráfica. Por último observamos el archivo de log, con las mediciones de los diferentes tipos de estrategias. 
+ 
 ![SOLINDAR](Imagenes/Proyecto/aplicacion_SONAR.jpg)  
 _Estrategia SONAR_
 
