@@ -22,24 +22,32 @@ Para completar los requerimientos es necesario el diseño y prueba del hardware 
 
 ## Ejecución del proyecto:
 En la siguiente imagen se muestra el montaje final de nuestra implementación del hardware, donde se puede observar en la parte superior el circuito regulador a 5 voltios, además de los respectivos circuitos de acondicionamiento y protección para cada sensor implementado.
-![Montaje circuitos](Imagenes/Proyecto/Montaje1.jpg)
-
+![Montaje circuitos](Imagenes/Proyecto/Montaje1.jpg)   
 _Montaje principal_
 
-A continuación se muestra el montaje de los respectivos sensores SONAR, LIDAR sobre el motor de pasos a controlar.
-
-![Montaje motor](Imagenes/Proyecto/Montaje2.jpg)
-
+A continuación se muestra el montaje de los respectivos sensores SONAR, LIDAR sobre el motor de pasos a controlar. Además se muestra el montaje de prueba, con el fin de realizar mediciones sobre un entorno conocido para verificar el funcionamiento correcto del SOLINDAR.  
+![Montaje motor](Imagenes/Proyecto/Montaje2.jpg)  
 _Montaje sensores/motor_
 
-En las siguientes imágenes podemos observar las diferentes estrategias de detección implementadas dentro de la interfaz gráfica. Para ello se realizo el mismo montaje con obstáculos en su entorno, para observar las  diferencias entre las distintas estrategias implementadas. Por último observamos el archivo de log, con las mediciones de los diferentes tipos de estrategias.
- 
-![SOLINDAR](Imagenes/Proyecto/Simulacion_GUI.jpg)
+![Montaje de prueba](Imagenes/Proyecto/Montaje_prueba.jpg)  
+_Montaje Prueba_  
 
+En las siguientes imágenes podemos observar las diferentes estrategias de detección implementadas dentro de la interfaz gráfica. Queda evidenciado que mediante la estrategia de "Fusión", se logra una mejor medicion debido a la estrategia de comparar la data de cada uno de los sensores.
+
+Por último observamos el archivo de log, con las mediciones de los diferentes tipos de estrategias.  
+![SOLINDAR](Imagenes/Proyecto/Simulacion_GUI.jpg)  
 _Mediciones SOLINDAR_
 
-![LOG](Imagenes/Proyecto/Log.jpg)
+![SONAR](Imagenes/Proyecto/aplicacion_SONAR.jpg)  
+_Mediciones SOLINDAR_  
 
+![SOLINDAR](Imagenes/Proyecto/aplicacion_LIDAR.jpg)  
+_Mediciones SOLINDAR_  
+
+![SOLINDAR](Imagenes/Proyecto/aplicacion_FUSION.jpg)  
+_Mediciones SOLINDAR_  
+
+![LOG](Imagenes/Proyecto/Log.jpg)  
 _Log mediciones_
 
 Podemos validar que la medición recomendable es la fusión, ya que presenta un mayor grado de precisión, esto debido a la generación del dato de medición respecto a los dos sensores diferentes. 
