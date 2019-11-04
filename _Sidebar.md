@@ -1,6 +1,6 @@
 [Home](https://github.com/USB-EC3883-III-2019/EC3883-G05/wiki)
 
-## Proyecto1 (SOLINDAR)
+## Proyecto 1 (SOLINDAR)
 
 - [Anteproyecto](https://github.com/USB-EC3883-III-2019/EC3883-G05/wiki/Anteproyecto_A)
 - [SOLINDAR](https://github.com/USB-EC3883-III-2019/EC3883-G05/wiki/SOLINDAR)
