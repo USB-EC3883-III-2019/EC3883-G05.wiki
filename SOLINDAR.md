@@ -29,23 +29,20 @@ A continuación se muestra el montaje de los respectivos sensores SONAR, LIDAR s
 ![Montaje motor](Imagenes/Proyecto/Montaje2.jpg)  
 _Montaje sensores/motor_
 
-![Montaje de prueba](Imagenes/Proyecto/Montaje_prueba.jpg)  
+![Montaje de prueba](Imagenes/Proyecto/Montaje_Prueba.jpg)  
 _Montaje Prueba_  
 
 En las siguientes imágenes podemos observar las diferentes estrategias de detección implementadas dentro de la interfaz gráfica. Queda evidenciado que mediante la estrategia de "Fusión", se logra una mejor medicion debido a la estrategia de comparar la data de cada uno de los sensores.
 
 Por último observamos el archivo de log, con las mediciones de los diferentes tipos de estrategias.  
-![SOLINDAR](Imagenes/Proyecto/Simulacion_GUI.jpg)  
-_Mediciones SOLINDAR_
+![SOLINDAR](Imagenes/Proyecto/aplicacion_SONAR.jpg)  
+_Estrategia SONAR_
 
-![SONAR](Imagenes/Proyecto/aplicacion_SONAR.jpg)  
-_Mediciones SOLINDAR_  
-
-![SOLINDAR](Imagenes/Proyecto/aplicacion_LIDAR.jpg)  
-_Mediciones SOLINDAR_  
-
+![SONAR](Imagenes/Proyecto/aplicacion_LIDAR.jpg)  
+_Estrategia LIDAR_  
+  
 ![SOLINDAR](Imagenes/Proyecto/aplicacion_FUSION.jpg)  
-_Mediciones SOLINDAR_  
+_Estrategia SOLINDAR_  
 
 ![LOG](Imagenes/Proyecto/Log.jpg)  
 _Log mediciones_
