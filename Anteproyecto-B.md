@@ -31,7 +31,8 @@ Para ello se generarán desde el microcontrolador una secuencia de bits que ser�
 
 _Diagrama de bloques Hardware_
 
-* **Diseño Específico: Firmware**
+* **Diseño Específico: Firmware**  
+
 Para el diseño del firmware, se dividió en bloques por procesos que el microcontrolador debe realizar.
 
 El proceso contempla muestreo de las señales provenientes de los sensores, su procesamiento, empaquetado de datos y transmisión de estos a la PC. Además de recibir el mensaje de la PC cuando sea introducido por el usuario "Master" empaquetar el mensaje según la ruta deseada, y generar las señales para codificarla. 
