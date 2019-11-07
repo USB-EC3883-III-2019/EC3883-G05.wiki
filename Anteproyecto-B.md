@@ -21,6 +21,7 @@ La información será enviada por infrarrojo entre torres solindar, y mediante c
 
 ## Diseño
 * **Diseño Básico**
+
 El esquema general del sistema completo es el presentado a continuación, de aquí nuestros esfuerzos serán principalmente en los dos últimos bloques que componen el desarrollo del firmware para la implementación de las mediciones del SOLINDAR, su procesamiento y transmisión de datos no solo desde y hacia la PC, sino también entre las diferentes torres mediante la comunicación por sensores infrarrojos. Por otro lado se desarrollara una interfaz gráfica para el usuario "Master" como software en PC.
 
 _Diagrama de bloques sistema completo_ 
@@ -39,6 +40,7 @@ Para el diseño del firmware, se dividió en bloques por procesos que el microco
 El proceso contempla muestreo de las señales provenientes de los sensores, su procesamiento, empaquetado de datos y transmisión de estos a la PC. Además de recibir el mensaje de la PC cuando sea introducido por el usuario "Master" empaquetar el mensaje según la ruta deseada, y generar las señales para codificarla. 
 
 _Diagrama de bloques Firmware_
+
 ## Firmware
 
 ## Software
