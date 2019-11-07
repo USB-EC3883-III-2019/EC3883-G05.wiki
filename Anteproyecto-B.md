@@ -1,5 +1,5 @@
 # Anteproyecto Comunicación entre torres
-![Topología comunicación entre torres](Imagenes/Anteproyecto B/Comunicacion_torres.jpg)
+![](Imagenes/Anteproyecto B/Comunicacion_torres.jpg)
 _Topología  comunicación entre torres_
 
 ## Descripción del Proyecto
