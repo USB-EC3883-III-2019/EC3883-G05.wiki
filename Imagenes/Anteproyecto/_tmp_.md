@@ -128,3 +128,24 @@ cond1(yes)->op1->io->e
 cond1(no)->cond1
 
 ````
+# Anteproyecto B
+
+## Programa principal Software
+````flow
+st=>start: Start
+e=>end
+op1=>operation: Configurar entorno:
+• Puerto Serial
+• Callbacks
+• UIFigure
+op2=>subroutine: Introducir datos usuario
+op3=>operation: Procesar y empaquetar datos
+cond1=>condition: ¿Data recibida?
+op4=>subroutine: Desempaquetar y procesar datos
+op5=>operation: Actualizar UIFigure 
+                 Mostrar mensaje
+
+st->op1->op2->op3->cond1
+cond1(yes)->op4->op5->e
+cond1(no)->cond1
+````
