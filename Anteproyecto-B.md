@@ -46,5 +46,8 @@ _Diagrama de bloques Firmware_
 ## Software
 La interfaz gráfica se encargará de establecer la conexión por puerto serial con el microcontrolador.
 
-El usuario sera capaz de elegir las zonas donde están ubicadas las torres que se desean comunicar, el mensaje que se desea enviar, además de recibir el mensaje cuando venga de las demás torres. A continuación se muestran las rutinas de interés. 
+El usuario sera capaz de elegir las zonas donde están ubicadas las torres que se desean comunicar, el mensaje que se desea enviar, además de recibir el mensaje cuando venga de las demás torres. A continuación se muestran las rutinas de interés.
+
+![](Imagenes/Anteproyecto/Diagrama_de_flujo_software_B.jpg)   
+ _Diagrama de flujo Software_
 ## Protocolo de comunicación
