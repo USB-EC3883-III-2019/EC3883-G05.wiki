@@ -24,6 +24,7 @@ La información será enviada por infrarrojo entre torres solindar, y mediante c
 
 El esquema general del sistema completo es el presentado a continuación, de aquí nuestros esfuerzos serán principalmente en los dos últimos bloques que componen el desarrollo del firmware para la implementación de las mediciones del SOLINDAR, su procesamiento para localizar la siguiente torre y transmisión de datos no solo desde y hacia la PC, sino también entre las diferentes torres mediante la comunicación por sensores infrarrojos. Por otro lado se desarrollara una interfaz gráfica para el usuario "Master" como software en PC.
 
+![Diagrama de bloques sistema completo](Imagenes/Anteproyecto/Diagramadebloquesdiseñobasico_anteproyectoB.jpg)  
 _Diagrama de bloques sistema completo_ 
 
 * **Diseño Específico: Hardware**
@@ -31,6 +32,7 @@ _Diagrama de bloques sistema completo_
 Ademas de la implementación del sistema del motor, que esta dividida en sub-etapas. Es necesario la implementación de un circuito que complemente las señales provenientes con el micro para poder realizar la modulación de la información que se desea enviar por infrarrojo.
 Para ello se generarán desde el microcontrolador una secuencia de bits que serán recibidas por el driver para el movimiento del motor, y mediante una compuerta "AND" se realizará la modulación de las respectivas señales provenientes del microcontrolador.
 
+![Diagrama de bloques Hardware](Imagenes/Anteproyecto/DiagramadebloquesHardware_anteproyectoB.jpg)  
 _Diagrama de bloques Hardware_
 
 * **Diseño Específico: Firmware**  
@@ -39,6 +41,7 @@ Para el diseño del firmware, se dividió en bloques por procesos que el microco
 
 El proceso contempla muestreo de las señales provenientes de los sensores, su procesamiento, empaquetado de datos y transmisión de estos a la PC en caso del que mensaje llegue de vuelta al "Master". Además de recibir el mensaje de la PC cuando sea introducido por el usuario, empaquetar el mensaje según la ruta deseada, y generar las señales para codificarla. 
 
+![Diagrama de bloques Firmware](Imagenes/Anteproyecto/Diagramadebloquesfirmware_anteproyectoB.jpg)  
 _Diagrama de bloques Firmware_
 
 ## Firmware
