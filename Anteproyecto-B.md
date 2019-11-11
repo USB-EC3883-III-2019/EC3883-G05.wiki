@@ -53,4 +53,8 @@ El usuario sera capaz de elegir las zonas donde están ubicadas las torres que s
 
 ![](Imagenes/Anteproyecto/Diagrama_de_flujo_software_B.jpg)   
  _Diagrama de flujo Software_
+
 ## Protocolo de comunicación
+Para la comunicación entre torres, se definió la siguiente trama:
+
+![](Imagenes/Anteproyecto/Protocolo_M2M.svg)   
