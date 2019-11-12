@@ -41,7 +41,7 @@ _Diagrama de bloques Hardware_
 ## Firmware
 En el siguiente diagrama se muestra el modo de operación básico del microcontrolador.
 
-![Diagrama de bloques Firmware](Imagenes/Anteproyecto/A2_Firm.jpg)  
+![Diagrama de bloques Firmware](Imagenes/Anteproyecto/A2_Firm.svg)  
 
 Dependiendo de si está configurado como *master* o *slave*, realizará operaciones diferentes.
 
