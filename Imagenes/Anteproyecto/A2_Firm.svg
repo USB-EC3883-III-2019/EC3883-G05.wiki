@@ -1,0 +1,208 @@
+<!DOCTYPE svg [<!ENTITY nbsp "&#160;">]><svg width="100%" height="673pt" viewBox="0.00 0.00 371.28 673.00" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink">
+<g id="graph0" class="graph" transform="scale(1 1) rotate(0) translate(4 669)">
+<title>state transitions</title>
+<polygon fill="#ffffff" stroke="transparent" points="-4,4 -4,-669 367.279,-669 367.279,4 -4,4"></polygon>
+<!-- initial -->
+<g id="node1" class="node">
+<title>initial</title>
+<ellipse fill="#000000" stroke="#000000" stroke-width="2" cx="262.5" cy="-659.5" rx="5.5" ry="5.5"></ellipse>
+</g>
+<!-- op1 -->
+<g id="node2" class="node">
+<title>op1</title>
+<polygon fill="transparent" stroke="transparent" stroke-width="2" points="304.5,-626 220.5,-626 220.5,-560 304.5,-560 304.5,-626"></polygon>
+<text text-anchor="start" x="237.5034" y="-609.2" font-family="Helvetica,sans-Serif" font-size="12.00" fill="#000000">Inicializar</text>
+<text text-anchor="start" x="226.5" y="-589.2" font-family="Helvetica,sans-Serif" font-size="12.00" fill="#000000">• Módulos</text>
+<text text-anchor="start" x="226.0224" y="-569.2" font-family="Helvetica,sans-Serif" font-size="12.00" fill="#000000">• Periféricos</text>
+<polygon fill="#000000" stroke="#000000" points="220.5,-603 220.5,-603 304.5,-603 304.5,-603 220.5,-603"></polygon>
+<path fill="none" stroke="#000000" stroke-width="2" d="M233.5,-561C233.5,-561 291.5,-561 291.5,-561 297.5,-561 303.5,-567 303.5,-573 303.5,-573 303.5,-613 303.5,-613 303.5,-619 297.5,-625 291.5,-625 291.5,-625 233.5,-625 233.5,-625 227.5,-625 221.5,-619 221.5,-613 221.5,-613 221.5,-573 221.5,-573 221.5,-567 227.5,-561 233.5,-561"></path>
+</g>
+<!-- initial&#45;&gt;op1 -->
+<g id="edge2" class="edge">
+<title>initial-&gt;op1</title>
+<path fill="none" stroke="#000000" d="M262.5,-653.8302C262.5,-649.6096 262.5,-643.4144 262.5,-636.5717"></path>
+<polygon fill="#000000" stroke="#000000" points="266.0001,-636.2378 262.5,-626.2378 259.0001,-636.2379 266.0001,-636.2378"></polygon>
+<text text-anchor="middle" x="263.8895" y="-637" font-family="Helvetica,sans-Serif" font-size="10.00" fill="#000000"> </text>
+</g>
+<!-- op2 -->
+<g id="node3" class="node">
+<title>op2</title>
+<polygon fill="transparent" stroke="transparent" stroke-width="2" points="290.5,-532 234.5,-532 234.5,-496 290.5,-496 290.5,-532"></polygon>
+<text text-anchor="start" x="250.5024" y="-510.2" font-family="Helvetica,sans-Serif" font-size="12.00" fill="#000000">Wait</text>
+<path fill="none" stroke="#000000" stroke-width="2" d="M246.8333,-497C246.8333,-497 278.1667,-497 278.1667,-497 283.8333,-497 289.5,-502.6667 289.5,-508.3333 289.5,-508.3333 289.5,-519.6667 289.5,-519.6667 289.5,-525.3333 283.8333,-531 278.1667,-531 278.1667,-531 246.8333,-531 246.8333,-531 241.1667,-531 235.5,-525.3333 235.5,-519.6667 235.5,-519.6667 235.5,-508.3333 235.5,-508.3333 235.5,-502.6667 241.1667,-497 246.8333,-497"></path>
+</g>
+<!-- op1&#45;&gt;op2 -->
+<g id="edge3" class="edge">
+<title>op1-&gt;op2</title>
+<path fill="none" stroke="#000000" d="M262.5,-559.9546C262.5,-554.1832 262.5,-548.2229 262.5,-542.5845"></path>
+<polygon fill="#000000" stroke="#000000" points="266.0001,-542.273 262.5,-532.2731 259.0001,-542.2731 266.0001,-542.273"></polygon>
+<text text-anchor="middle" x="263.8895" y="-543" font-family="Helvetica,sans-Serif" font-size="10.00" fill="#000000"> </text>
+</g>
+<!-- op3 -->
+<g id="node4" class="node">
+<title>op3</title>
+<polygon fill="transparent" stroke="transparent" stroke-width="2" points="185,-468 0,-468 0,-432 185,-432 185,-468"></polygon>
+<text text-anchor="start" x="11.3262" y="-446.2" font-family="Helvetica,sans-Serif" font-size="12.00" fill="#000000">Recibe por el microcontrolador</text>
+<path fill="none" stroke="#000000" stroke-width="2" d="M12.3333,-433C12.3333,-433 172.6667,-433 172.6667,-433 178.3333,-433 184,-438.6667 184,-444.3333 184,-444.3333 184,-455.6667 184,-455.6667 184,-461.3333 178.3333,-467 172.6667,-467 172.6667,-467 12.3333,-467 12.3333,-467 6.6667,-467 1,-461.3333 1,-455.6667 1,-455.6667 1,-444.3333 1,-444.3333 1,-438.6667 6.6667,-433 12.3333,-433"></path>
+</g>
+<!-- op2&#45;&gt;op3 -->
+<g id="edge4" class="edge">
+<title>op2-&gt;op3</title>
+<path fill="none" stroke="#000000" d="M234.428,-503.4317C211.5513,-494.8193 178.493,-482.3738 150.036,-471.6606"></path>
+<polygon fill="#000000" stroke="#000000" points="151.1751,-468.3497 140.5831,-468.1019 148.7087,-474.9008 151.1751,-468.3497"></polygon>
+<text text-anchor="start" x="193.5" y="-479" font-family="Helvetica,sans-Serif" font-size="10.00" fill="#000000">Slave &nbsp;&nbsp;</text>
+</g>
+<!-- op4 -->
+<g id="node5" class="node">
+<title>op4</title>
+<polygon fill="transparent" stroke="transparent" stroke-width="2" points="318.5,-468 206.5,-468 206.5,-432 318.5,-432 318.5,-468"></polygon>
+<text text-anchor="start" x="217.161" y="-446.2" font-family="Helvetica,sans-Serif" font-size="12.00" fill="#000000">Recibe por la PC</text>
+<path fill="none" stroke="#000000" stroke-width="2" d="M218.8333,-433C218.8333,-433 306.1667,-433 306.1667,-433 311.8333,-433 317.5,-438.6667 317.5,-444.3333 317.5,-444.3333 317.5,-455.6667 317.5,-455.6667 317.5,-461.3333 311.8333,-467 306.1667,-467 306.1667,-467 218.8333,-467 218.8333,-467 213.1667,-467 207.5,-461.3333 207.5,-455.6667 207.5,-455.6667 207.5,-444.3333 207.5,-444.3333 207.5,-438.6667 213.1667,-433 218.8333,-433"></path>
+</g>
+<!-- op2&#45;&gt;op4 -->
+<g id="edge5" class="edge">
+<title>op2-&gt;op4</title>
+<path fill="none" stroke="#000000" d="M262.5,-495.8314C262.5,-490.4728 262.5,-484.4735 262.5,-478.6262"></path>
+<polygon fill="#000000" stroke="#000000" points="266.0001,-478.4363 262.5,-468.4363 259.0001,-478.4363 266.0001,-478.4363"></polygon>
+<text text-anchor="start" x="262.5" y="-479" font-family="Helvetica,sans-Serif" font-size="10.00" fill="#000000">Master &nbsp;&nbsp;</text>
+</g>
+<!-- op5 -->
+<g id="node6" class="node">
+<title>op5</title>
+<polygon fill="transparent" stroke="transparent" stroke-width="2" points="169.5,-404 15.5,-404 15.5,-368 169.5,-368 169.5,-404"></polygon>
+<text text-anchor="start" x="26.1454" y="-382.2" font-family="Helvetica,sans-Serif" font-size="12.00" fill="#000000">Desempaqueta los datos</text>
+<path fill="none" stroke="#000000" stroke-width="2" d="M27.8333,-369C27.8333,-369 157.1667,-369 157.1667,-369 162.8333,-369 168.5,-374.6667 168.5,-380.3333 168.5,-380.3333 168.5,-391.6667 168.5,-391.6667 168.5,-397.3333 162.8333,-403 157.1667,-403 157.1667,-403 27.8333,-403 27.8333,-403 22.1667,-403 16.5,-397.3333 16.5,-391.6667 16.5,-391.6667 16.5,-380.3333 16.5,-380.3333 16.5,-374.6667 22.1667,-369 27.8333,-369"></path>
+</g>
+<!-- op3&#45;&gt;op5 -->
+<g id="edge6" class="edge">
+<title>op3-&gt;op5</title>
+<path fill="none" stroke="#000000" d="M92.5,-431.8314C92.5,-426.4728 92.5,-420.4735 92.5,-414.6262"></path>
+<polygon fill="#000000" stroke="#000000" points="96.0001,-414.4363 92.5,-404.4363 89.0001,-414.4363 96.0001,-414.4363"></polygon>
+<text text-anchor="middle" x="93.8895" y="-415" font-family="Helvetica,sans-Serif" font-size="10.00" fill="#000000"> </text>
+</g>
+<!-- op4&#45;&gt;op5 -->
+<g id="edge7" class="edge">
+<title>op4-&gt;op5</title>
+<path fill="none" stroke="#000000" d="M214.2395,-431.8314C194.235,-424.3002 170.8686,-415.5035 149.9857,-407.6417"></path>
+<polygon fill="#000000" stroke="#000000" points="151.1786,-404.351 140.5867,-404.1032 148.7123,-410.9022 151.1786,-404.351"></polygon>
+<text text-anchor="middle" x="194.8895" y="-415" font-family="Helvetica,sans-Serif" font-size="10.00" fill="#000000"> </text>
+</g>
+<!-- ^op11? -->
+<g id="node12" class="node">
+<title>^op11?</title>
+<polygon fill="transparent" stroke="#000000" stroke-width="2" points="70.5,-340 58,-327.5 70.5,-315 83,-327.5 70.5,-340"></polygon>
+<text text-anchor="middle" x="70.5" y="-324.5" font-family="Helvetica,sans-Serif" font-size="10.00" fill="#000000"> </text>
+</g>
+<!-- op5&#45;&gt;^op11? -->
+<g id="edge8" class="edge">
+<title>op5-&gt;^op11?</title>
+<path fill="none" stroke="#000000" d="M85.6597,-367.8109C83.1101,-361.0315 80.211,-353.3224 77.6356,-346.4743"></path>
+<polygon fill="#000000" stroke="#000000" points="80.7479,-344.8068 73.9519,-336.6788 74.1959,-347.2708 80.7479,-344.8068"></polygon>
+<text text-anchor="middle" x="83.8895" y="-351" font-family="Helvetica,sans-Serif" font-size="10.00" fill="#000000"> </text>
+</g>
+<!-- op6 -->
+<g id="node7" class="node">
+<title>op6</title>
+<polygon fill="transparent" stroke="transparent" stroke-width="2" points="225.5,-287 119.5,-287 119.5,-251 225.5,-251 225.5,-287"></polygon>
+<text text-anchor="start" x="130.1544" y="-265.2" font-family="Helvetica,sans-Serif" font-size="12.00" fill="#000000">Detecta la Zona</text>
+<path fill="none" stroke="#000000" stroke-width="2" d="M131.8333,-252C131.8333,-252 213.1667,-252 213.1667,-252 218.8333,-252 224.5,-257.6667 224.5,-263.3333 224.5,-263.3333 224.5,-274.6667 224.5,-274.6667 224.5,-280.3333 218.8333,-286 213.1667,-286 213.1667,-286 131.8333,-286 131.8333,-286 126.1667,-286 120.5,-280.3333 120.5,-274.6667 120.5,-274.6667 120.5,-263.3333 120.5,-263.3333 120.5,-257.6667 126.1667,-252 131.8333,-252"></path>
+</g>
+<!-- op7 -->
+<g id="node8" class="node">
+<title>op7</title>
+<polygon fill="transparent" stroke="transparent" stroke-width="2" points="265.5,-199 107.5,-199 107.5,-163 265.5,-163 265.5,-199"></polygon>
+<text text-anchor="start" x="118.4714" y="-177.2" font-family="Helvetica,sans-Serif" font-size="12.00" fill="#000000">Empaqueta nuevos datos</text>
+<path fill="none" stroke="#000000" stroke-width="2" d="M119.8333,-164C119.8333,-164 253.1667,-164 253.1667,-164 258.8333,-164 264.5,-169.6667 264.5,-175.3333 264.5,-175.3333 264.5,-186.6667 264.5,-186.6667 264.5,-192.3333 258.8333,-198 253.1667,-198 253.1667,-198 119.8333,-198 119.8333,-198 114.1667,-198 108.5,-192.3333 108.5,-186.6667 108.5,-186.6667 108.5,-175.3333 108.5,-175.3333 108.5,-169.6667 114.1667,-164 119.8333,-164"></path>
+</g>
+<!-- op6&#45;&gt;op7 -->
+<g id="edge11" class="edge">
+<title>op6-&gt;op7</title>
+<path fill="none" stroke="#000000" d="M175.4008,-250.7663C177.2967,-238.8492 179.8121,-223.0384 181.9688,-209.4817"></path>
+<polygon fill="#000000" stroke="#000000" points="185.4882,-209.636 183.6029,-199.2103 178.5751,-208.5362 185.4882,-209.636"></polygon>
+<text text-anchor="middle" x="183.8895" y="-222" font-family="Helvetica,sans-Serif" font-size="10.00" fill="#000000"> </text>
+</g>
+<!-- op8 -->
+<g id="node9" class="node">
+<title>op8</title>
+<polygon fill="transparent" stroke="transparent" stroke-width="2" points="289.5,-135 95.5,-135 95.5,-99 289.5,-99 289.5,-135"></polygon>
+<text text-anchor="start" x="106.1516" y="-113.2" font-family="Helvetica,sans-Serif" font-size="12.00" fill="#000000">Posiciona transmisor IR en zona</text>
+<path fill="none" stroke="#000000" stroke-width="2" d="M107.8333,-100C107.8333,-100 277.1667,-100 277.1667,-100 282.8333,-100 288.5,-105.6667 288.5,-111.3333 288.5,-111.3333 288.5,-122.6667 288.5,-122.6667 288.5,-128.3333 282.8333,-134 277.1667,-134 277.1667,-134 107.8333,-134 107.8333,-134 102.1667,-134 96.5,-128.3333 96.5,-122.6667 96.5,-122.6667 96.5,-111.3333 96.5,-111.3333 96.5,-105.6667 102.1667,-100 107.8333,-100"></path>
+</g>
+<!-- op7&#45;&gt;op8 -->
+<g id="edge12" class="edge">
+<title>op7-&gt;op8</title>
+<path fill="none" stroke="#000000" d="M188.2033,-162.8314C188.7057,-157.4728 189.2681,-151.4735 189.8163,-145.6262"></path>
+<polygon fill="#000000" stroke="#000000" points="193.3228,-145.7194 190.7716,-135.4363 186.3534,-145.0659 193.3228,-145.7194"></polygon>
+<text text-anchor="middle" x="191.8895" y="-146" font-family="Helvetica,sans-Serif" font-size="10.00" fill="#000000"> </text>
+</g>
+<!-- op9 -->
+<g id="node10" class="node">
+<title>op9</title>
+<polygon fill="transparent" stroke="transparent" stroke-width="2" points="272.5,-71 112.5,-71 112.5,-35 272.5,-35 272.5,-71"></polygon>
+<text text-anchor="start" x="123.4952" y="-49.2" font-family="Helvetica,sans-Serif" font-size="12.00" fill="#000000">Envía a microcontrolador</text>
+<path fill="none" stroke="#000000" stroke-width="2" d="M124.8333,-36C124.8333,-36 260.1667,-36 260.1667,-36 265.8333,-36 271.5,-41.6667 271.5,-47.3333 271.5,-47.3333 271.5,-58.6667 271.5,-58.6667 271.5,-64.3333 265.8333,-70 260.1667,-70 260.1667,-70 124.8333,-70 124.8333,-70 119.1667,-70 113.5,-64.3333 113.5,-58.6667 113.5,-58.6667 113.5,-47.3333 113.5,-47.3333 113.5,-41.6667 119.1667,-36 124.8333,-36"></path>
+</g>
+<!-- op8&#45;&gt;op9 -->
+<g id="edge13" class="edge">
+<title>op8-&gt;op9</title>
+<path fill="none" stroke="#000000" d="M192.5,-98.8314C192.5,-93.4728 192.5,-87.4735 192.5,-81.6262"></path>
+<polygon fill="#000000" stroke="#000000" points="196.0001,-81.4363 192.5,-71.4363 189.0001,-81.4363 196.0001,-81.4363"></polygon>
+<text text-anchor="middle" x="193.8895" y="-82" font-family="Helvetica,sans-Serif" font-size="10.00" fill="#000000"> </text>
+</g>
+<!-- ]join -->
+<g id="node13" class="node">
+<title>]join</title>
+<polygon fill="#000000" stroke="#000000" stroke-width="2" points="219.5,-7 165.5,-7 165.5,0 219.5,0 219.5,-7"></polygon>
+<text text-anchor="middle" x="192.5" y=".1" font-family="Helvetica,sans-Serif" font-size="12.00" fill="#000000"> </text>
+</g>
+<!-- op9&#45;&gt;]join -->
+<g id="edge14" class="edge">
+<title>op9-&gt;]join</title>
+<path fill="none" stroke="#000000" d="M192.5,-34.8491C192.5,-29.1375 192.5,-22.9201 192.5,-17.5394"></path>
+<polygon fill="#000000" stroke="#000000" points="196.0001,-17.1348 192.5,-7.1348 189.0001,-17.1349 196.0001,-17.1348"></polygon>
+<text text-anchor="middle" x="193.8895" y="-18" font-family="Helvetica,sans-Serif" font-size="10.00" fill="#000000"> </text>
+</g>
+<!-- op10 -->
+<g id="node11" class="node">
+<title>op10</title>
+<polygon fill="transparent" stroke="transparent" stroke-width="2" points="114,-243 27,-243 27,-207 114,-207 114,-243"></polygon>
+<text text-anchor="start" x="38.33" y="-221.2" font-family="Helvetica,sans-Serif" font-size="12.00" fill="#000000">Envía a PC</text>
+<path fill="none" stroke="#000000" stroke-width="2" d="M39.3333,-208C39.3333,-208 101.6667,-208 101.6667,-208 107.3333,-208 113,-213.6667 113,-219.3333 113,-219.3333 113,-230.6667 113,-230.6667 113,-236.3333 107.3333,-242 101.6667,-242 101.6667,-242 39.3333,-242 39.3333,-242 33.6667,-242 28,-236.3333 28,-230.6667 28,-230.6667 28,-219.3333 28,-219.3333 28,-213.6667 33.6667,-208 39.3333,-208"></path>
+</g>
+<!-- op10&#45;&gt;]join -->
+<g id="edge15" class="edge">
+<title>op10-&gt;]join</title>
+<path fill="none" stroke="#000000" d="M70.5,-206.8801C70.5,-191.4825 70.5,-168.7917 70.5,-149 70.5,-149 70.5,-149 70.5,-53 70.5,-32.9242 127.9416,-17.0931 163.9951,-9.1339"></path>
+<polygon fill="#000000" stroke="#000000" points="164.9187,-12.5158 173.9708,-7.0104 163.4612,-5.6691 164.9187,-12.5158"></polygon>
+<text text-anchor="middle" x="71.8895" y="-114" font-family="Helvetica,sans-Serif" font-size="10.00" fill="#000000"> </text>
+</g>
+<!-- ^op11?&#45;&gt;op6 -->
+<g id="edge10" class="edge">
+<title>^op11?-&gt;op6</title>
+<path fill="none" stroke="#000000" d="M78.5038,-322.9096C89.9887,-316.3227 111.9459,-303.7295 131.7517,-292.3704"></path>
+<polygon fill="#000000" stroke="#000000" points="133.7216,-295.2754 140.6549,-287.2641 130.239,-289.2032 133.7216,-295.2754"></polygon>
+<text text-anchor="start" x="125.5" y="-298" font-family="Helvetica,sans-Serif" font-size="10.00" fill="#000000">No &nbsp;&nbsp;</text>
+</g>
+<!-- ^op11?&#45;&gt;op10 -->
+<g id="edge9" class="edge">
+<title>^op11?-&gt;op10</title>
+<path fill="none" stroke="#000000" d="M70.5,-314.9315C70.5,-299.706 70.5,-273.5911 70.5,-253.4132"></path>
+<polygon fill="#000000" stroke="#000000" points="74.0001,-253.2068 70.5,-243.2068 67.0001,-253.2069 74.0001,-253.2068"></polygon>
+<text text-anchor="start" x="70.5" y="-298" font-family="Helvetica,sans-Serif" font-size="10.00" fill="#000000">Sí &nbsp;&nbsp;</text>
+</g>
+<!-- ^op11?&#45;&gt;^op11? -->
+<g id="edge1" class="edge">
+<title>^op11?-&gt;^op11?</title>
+<path fill="none" stroke="transparent" d="M79.6861,-330.917C91.2413,-333.6664 105,-332.5273 105,-327.5 105,-323.8866 97.8922,-322.2819 89.6036,-322.686"></path>
+<polygon fill="transparent" stroke="transparent" points="89.1001,-319.2222 79.6861,-324.083 90.0766,-326.1538 89.1001,-319.2222"></polygon>
+<text text-anchor="start" x="105" y="-324.5" font-family="Helvetica,sans-Serif" font-size="10.00" fill="#000000">¿Se es master y se recibió de vuelta el mensaje?</text>
+</g>
+<!-- ]join&#45;&gt;op2 -->
+<g id="edge16" class="edge">
+<title>]join-&gt;op2</title>
+<path fill="none" stroke="#000000" d="M219.866,-5.8753C267.4708,-10.7692 360.5,-24.0379 360.5,-53 360.5,-450 360.5,-450 360.5,-450 360.5,-479.9523 328.0113,-496.6301 300.4463,-505.39"></path>
+<polygon fill="#000000" stroke="#000000" points="299.2016,-502.1072 290.5829,-508.269 301.163,-508.8268 299.2016,-502.1072"></polygon>
+<text text-anchor="middle" x="361.8895" y="-266" font-family="Helvetica,sans-Serif" font-size="10.00" fill="#000000"> </text>
+</g>
+</g>
+</svg>

@@ -29,22 +29,26 @@ _Diagrama de bloques sistema completo_
 
 * **Diseño Específico: Hardware**
 
-Ademas de la implementación del sistema del motor, que esta dividida en sub-etapas. Es necesario la implementación de un circuito que complemente las señales provenientes con el micro para poder realizar la modulación de la información que se desea enviar por infrarrojo.
-Para ello se generarán desde el microcontrolador una secuencia de bits que serán recibidas por el driver para el movimiento del motor, y mediante una compuerta "AND" se realizará la modulación de las respectivas señales provenientes del microcontrolador.
+Ademas de la implementación del sistema del motor, que esta dividida en sub-etapas. Es necesario la implementación de un circuito que complemente las señales provenientes con el microcontrolador para poder realizar la modulación de la información que se desea enviar por infrarrojo.
+Para ello se generarán desde el microcontrolador una secuencia de bits que serán recibidas por el driver para el movimiento del motor.
+
+La modulación se realizará en conjunto con una salida *PWM* y un puerto serial que pasarán por una compuerta *AND*, esto permite hacer la modulación por Hardware, reduciendo el esfuerzo necesario para la comunicación, ya que esta será transparente y se hará escribiendo y leyendo el puerto serial directamente.
 
 ![Diagrama de bloques Hardware](Imagenes/Anteproyecto/DiagramadebloquesHardware_anteproyectoB.jpg)  
 _Diagrama de bloques Hardware_
 
-* **Diseño Específico: Firmware**  
-
-Para el diseño del firmware, se dividió en bloques por procesos que el microcontrolador debe realizar.
-
-El proceso contempla muestreo de las señales provenientes de los sensores, su procesamiento, empaquetado de datos y transmisión de estos a la PC en caso del que mensaje llegue de vuelta al "Master". Además de recibir el mensaje de la PC cuando sea introducido por el usuario, empaquetar el mensaje según la ruta deseada, y generar las señales para codificarla. 
-
-![Diagrama de bloques Firmware](Imagenes/Anteproyecto/Diagramadebloquesfirmware_anteproyectoB.jpg)  
-_Diagrama de bloques Firmware_
 
 ## Firmware
+En el siguiente diagrama se muestra el modo de operación básico del microcontrolador.
+
+![Diagrama de bloques Firmware](Imagenes/Anteproyecto/A2_Firm.svg)  
+
+Dependiendo de si está configurado como *master* o *slave*, realizará operaciones diferentes.
+
+En caso de que este como *master*, recibirá el mensaje a enviar por la PC y se lo pasará a la siguiente torre de manera continua hasta que el mensaje le regrese por otra torre, después de esto el mensaje se enviará a la PC para verificar si el mensaje es correcto.
+
+En el caso de estar configurado como *slave* el microcontrolador se limitará a recibir el datos de otra torre y retransmitirla a la siguiente.
+
 
 ## Software
 La interfaz gráfica se encargará de establecer la conexión por puerto serial con el microcontrolador.
@@ -58,3 +62,7 @@ El usuario sera capaz de elegir las zonas donde están ubicadas las torres que s
 Para la comunicación entre torres, se definió la siguiente trama:
 
 ![](Imagenes/Anteproyecto/Protocolo_M2M.svg)   
+
+Con este entramado se pueden realizar hasta 4 saltos para una ruta y se puede enviar un mensaje que contiene un byte de datos.
+
+El byte de datos se divide en dos para poder cumplir con los requerimientos de tiempo del receptor infrarrojo.
