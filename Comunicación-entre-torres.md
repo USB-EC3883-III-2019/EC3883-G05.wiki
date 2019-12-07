@@ -1,5 +1,6 @@
 # Comunicación entre torres
-![](Imagenes/Anteproyecto/Solindar.jpg)
+![](Imagenes/Anteproyecto/Comunicacion_torres.jpg)
+_Topología  comunicación entre torres_
 
 _Montaje SOLINDAR_
 ## Introducción al proyecto:
