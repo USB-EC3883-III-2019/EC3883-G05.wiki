@@ -45,39 +45,6 @@ _Circuito Emisor IR_
 
 _Circuito Receptor IR_
 
-### Características del Infrarrojo - GP2Y0A21YK
-El sensor GP2Y0A21YK tiene ciertas condiciones para la frecuencia de muestreo, además que su curva característica es no lineal, como se observan en las siguientes imégenes
-
-![Timing](Imagenes/Proyecto/SRF05_timing.png)
-
-_GP2Y0A21YK - Timing Chart_
-
-![Curve](Imagenes/Proyecto/SRF05_curve.png)
-
-_GP2Y0A21YK - Analog Output Voltage vs Distance to Reflective Object_
-
-Para poder trabajar con esa curva no lineal, se realizaron mediciones de la tensión vs distancia y posteriormente se aproximó la curva con un polinomio de orden 8.
-Con esto se consiguió un error de menos de 1cm dentro de la región de operación al convertir los datos adquiridos.
-
-![Curve](Imagenes/Proyecto/LidarCurve.svg)
-
-_Aproximación de curva característica del sensor infrarrojo con un polinomio de orden 8_
-
-### Características del Ultrasonido - SRF05
-El sensor SRF05 puede operar a una frecuencia de muestreo máxima de 20Hz, además de esto se debe tener un pulso del _trigger_ de al menos 10us. En caso de que el tiempo del pulso sea mayor a 25ms, se considera que la señal se perdió.
-
-A continuación se presenta el diagrama en tiempo del sensor:
-
-![Timing](Imagenes/Proyecto/SRF05_timing_real.png)
-
-_SRF05 - Timing Chart_
-
+### Características del Receptor Infrarrojo - TSOP1136
 
 ### Montaje
-![Montaje principal](Imagenes/Proyecto/Montaje1.jpg)
-
-_Montaje principal_
-
-![Montaje motor](Imagenes/Proyecto/Montaje2.jpg)
-
-_Montaje sensores_
