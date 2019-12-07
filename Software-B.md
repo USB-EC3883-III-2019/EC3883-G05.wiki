@@ -6,9 +6,12 @@
 * [Ejecución GUI](#Ejecución-GUI)
 
 ### Diseño principal
+Para la interfaz gráfica se utilizo la siguiente metodología.
 ![Diagrama de flujo software](Imagenes/Anteproyecto/Diagrama_de_flujo_software_B.jpg)
 
 _Diagrama de flujo software_
+
+Podemos observar que luego de iniciar y configurar el entorno de la GUI, se procede a introducir los diferentes datos suministrados por el usuario dependiendo del tipo de ruta que desea realizar y el mensaje a enviar. Luego de enviado dichos datos al microcontrolador, la aplicación queda abierta para cuando el mensaje sea recibido por la misma torre Master.
 
 ### Desentramado
 La decodificación de la trama es un aspecto muy importante, debido a que si no es recibida la data en el orden correcto y si tampoco es decodificada en el orden correcto, podemos obtener lecturas erróneas o errores en la gráfica bastantes notables. Para sincronizar la data que llega directamente del buffer, se utiliza el algoritmo mostrado a continuación.
@@ -23,16 +26,14 @@ Es importante para la obtención de los datos, realizar la mascara correspondien
 Como mencionamos anteriormente, los callback son funciones que se activan a partir de condicionales que se pueden ejecutar en la interfaz gráfica a medida que sea requerido, los callbacks utilizados en la interfaz gráfica son:
 
 * readSerial
-* UIFigureRequest
-* SonarButtonValueChanged/LidarButtonValueChanged/FusionButtonValueChanged
-* SerialListValueChanged
-* OnSwitchValueChanged
+* TowersUIFigureRequest
+* Torre1DropDownValueChanged/Torre2DropDownValueChanged/Torre3DropDownValueChanged/Torre4DropDownValueChanged
+* MensajeaenviarEditFieldValueChanged
+* EnviarButtonValueChanged
 
-El callback mas importante puede ser el readSerial, el cual se genera el evento cuando el buffer se encuentra lleno, y este se encarga de leer la data del buffer y añadir los puntos a la gráfica en la aplicación.
+El callback mas importante puede ser el readSerial, el cual se genera el evento cuando el buffer se encuentra lleno, y este se encarga de leer la data del buffer y mostrar en pantalla el mensaje recibido. El otro callback destacado es EnviarButtonValueChanged, encargado de enviar los datos de las zonas y mensaje suministrado a la función de enviar para su empaquetado y envió al microcontrolador.
 
-El callback UIFigureRequest se encarga de detener el tiempo, cerrar el puerto serial y en resumen finalizar el proceso de lectura y graficación, con el fin de que cuando se cierre la aplicación sea todo ejecutado correctamente y en orden para que en la próxima ejecución todas las variables se encuentren ordenadas.
-
-Por último los callbacks relacionados con ValueChanged son aquellos que se encargan de encender y apagar tanto las diferentes gráficas, así como la función de log.
+Por último los callbacks relacionados con ValueChanged son aquellos que se encargan de seleccionar los valores de zonas y mensaje seleccionados por el usuario.
 
 ### Ejecución GUI
 
