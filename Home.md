@@ -7,12 +7,17 @@ Wiki para la materia cursada en el período Septiembre-Diciembre 2019, EC3883-La
 # Proyecto 1 (SOLINDAR)
 Elaboración de un SONAR/LIDAR de dos dimensiones de bajo costo y con fusión sensorial.
 
+Para obtener el estado final de este proyecto hacer `git checkout project_a`
+
   - **[Anteproyecto A](https://github.com/USB-EC3883-III-2019/EC3883-G05/wiki/Anteproyecto_A)**
   - **[SOLINDAR](https://github.com/USB-EC3883-III-2019/EC3883-G05/wiki/SOLINDAR)**
     - **[Hardware](https://github.com/USB-EC3883-III-2019/EC3883-G05/wiki/Hardware_A)**
     - **[Firmware](https://github.com/USB-EC3883-III-2019/EC3883-G05/wiki/Firmware_A)**
     - **[Software](https://github.com/USB-EC3883-III-2019/EC3883-G05/wiki/Software_A)**
+
 # Proyecto 2 (Comunicación entre torres)
+Para obtener el estado final de este proyecto hacer `git checkout project_b`
+
 Elaboración de un protocolo de comunicaciones entre diferentes torres compuestas por una estrategia de detección SOLINDAR.
  
   - **[Anteproyecto B](https://github.com/USB-EC3883-III-2019/EC3883-G05/wiki/Anteproyecto-B)**
