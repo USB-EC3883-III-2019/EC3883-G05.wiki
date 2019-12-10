@@ -65,3 +65,6 @@ _Señal Receptor IR_
 
 Para que el mensaje pueda ser decodificado correctamente por parte del receptor, es necesario que la señal que llegue a este sea de 36kHz. Es por ello que es necesario ajustar la señal del PWM de modulación con un periodo de 27,7 us con duty cycle de 50%, ademas se debe ajustar el mensaje asíncrono de la forma que pueda cubrir la condición de 10 ciclos por símbolo (3500 baudios), e invertir la polaridad de salida. Con dichas condiciones, podemos asegurar que la señal que llegue al receptor sea decodificada correctamente.
 ### Montaje
+![Montaje Principal](Imagenes/Proyecto/Montaje_2.jpeg)
+
+_Montaje Principal_
