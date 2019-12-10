@@ -27,7 +27,9 @@ Para realizar dicho circuito se utlizaron:
 
 Para el circuito de buffer utilizado para ambos sensores, se utilizó el integrado LM324N para la creación de los buffers que se encargarán del acople de impedancias entre los sensores y el microcontrolador.
 
-El emisor infrarrojo esta compuesto por una compuerta "AND", la cual realiza la modulación entre la señal PWM y el mensaje asíncrono, ambas señales provenientes del microcontrolador. Posteriormente, se somete un transistor a corte y saturación con la señal de 36kHz proveniente de la modulación, esto con el fin de el mensaje sea enviado por el LED infrarrojo mediante esta estrategia. Para el circuito receptor se realizo un ajuste de nivel de la señal entre 0-3V, para su lectura por el microcontrolador.
+El emisor infrarrojo esta compuesto por una compuerta "AND", la cual realiza la modulación entre la señal PWM y el mensaje asíncrono, ambas señales provenientes del microcontrolador, con esto se consigue una modulación por _hardware_ que simplifica mucho la codificación en el microcontrolador. Posteriormente, se somete un transistor a corte y saturación con la señal de 36kHz proveniente de la modulación, esto con el fin de el mensaje sea enviado por el LED infrarrojo mediante esta estrategia.
+
+Para el circuito receptor se realizo un ajuste de nivel de la señal entre 0-3V, para su lectura por el microcontrolador.
 
 Para realizar dichos circuitos se utilizaron:
 * 1 Resistencia 5.1KΩ
