@@ -24,7 +24,7 @@ El algoritmo básico del programa principal se muesta a continuación:
 
 ![Diagrama de bloques Firmware](Imagenes/Anteproyecto/A2_Firm.jpg)
 
-
+Además de la lógica del programa principal se tienen distintas interrupciones para manejar eventos asíncronos como la recepción de datos por serial, el control de velocidad del motor
 
 ### Protocolo de comunicación
 
