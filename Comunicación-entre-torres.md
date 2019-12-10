@@ -21,5 +21,9 @@ Para completar los requerimientos es necesario el diseño y prueba del hardware(
 
 En la siguiente imagen se muestra el montaje final de nuestra implementación del hardware, donde se puede observar en la parte superior el circuito regulador a 5 voltios, además de los respectivos circuitos de acondicionamiento y protección para cada sensor implementado. En la parte central podemos observar la compuerta "AND" con ambas señales provenientes del microcontrolador (PWM y mensaje asíncrono).
 
+![](Imagenes/Proyecto/Montaje_2.jpeg)    
+_Montaje Principal_
 
 Por ultimo observamos la interfaz de usuario con el campo donde el usuario puede escribir el mensaje que desea enviar, y las zonas dependiendo de las 4 torres que se desean comunicar.
+![](Imagenes/Proyecto/Aplicacion_Interfaz.JPG)    
+_Interfaz Gráfica_
